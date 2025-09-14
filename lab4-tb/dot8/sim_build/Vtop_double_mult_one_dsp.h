@@ -1,0 +1,341 @@
+// Verilated -*- C++ -*-
+// DESCRIPTION: Verilator output: Design internal header
+// See Vtop.h for the primary calling header
+
+#ifndef VERILATED_VTOP_DOUBLE_MULT_ONE_DSP_H_
+#define VERILATED_VTOP_DOUBLE_MULT_ONE_DSP_H_  // guard
+
+#include "verilated.h"
+
+
+class Vtop__Syms;
+
+class alignas(VL_CACHE_LINE_BYTES) Vtop_double_mult_one_dsp final : public VerilatedModule {
+  public:
+
+    // DESIGN SPECIFIC STATE
+    // Anonymous structures to workaround compiler member-count bugs
+    struct {
+        VL_IN8(clk,0,0);
+        CData/*0:0*/ inst__DOT__qcarryin_o_mux0;
+        CData/*0:0*/ inst__DOT__qcarryin_o_mux7;
+        CData/*0:0*/ inst__DOT__qcarryin_o_reg7;
+        CData/*0:0*/ inst__DOT__qcarryin_o_mux;
+        CData/*0:0*/ inst__DOT__qmultsignout_o_reg;
+        CData/*0:0*/ inst__DOT__carrycascout_o_reg;
+        CData/*0:0*/ inst__DOT__carrycascout_o_mux;
+        CData/*0:0*/ inst__DOT__CLK_in;
+        CData/*0:0*/ inst__DOT__qcarryin_o_mux_tmp;
+        VL_IN8(rst,0,0);
+        VL_IN8(clk_en,0,0);
+        VL_IN8(i_valid,0,0);
+        VL_IN8(i_a0,7,0);
+        VL_IN8(i_a1,7,0);
+        VL_IN8(i_b,7,0);
+        VL_OUT8(o_valid,0,0);
+        CData/*7:0*/ i_a0_pipelined;
+        CData/*7:0*/ i_a1_pipelined;
+        CData/*7:0*/ i_b_pipelined;
+        CData/*7:0*/ a0_star;
+        CData/*7:0*/ a1_star;
+        CData/*7:0*/ b_star;
+        CData/*0:0*/ signal_is_negative_a0;
+        CData/*0:0*/ signal_is_negative_a1;
+        CData/*0:0*/ signal_is_negative_b;
+        CData/*0:0*/ M0_needs_invert;
+        CData/*0:0*/ M1_needs_invert;
+        CData/*0:0*/ M0_needs_invert_pipelined_adder;
+        CData/*0:0*/ M1_needs_invert_pipelined_adder;
+        CData/*0:0*/ M0_needs_invert_pipelined_out;
+        CData/*0:0*/ M1_needs_invert_pipelined_out;
+        CData/*1:0*/ __Vcellinp__pipeline_M_invert_adder__i_signal;
+        CData/*7:0*/ check_a0__DOT__i_signal;
+        CData/*7:0*/ check_a0__DOT__o_signal;
+        CData/*0:0*/ check_a0__DOT__signal_is_negative;
+        CData/*7:0*/ check_b__DOT__i_signal;
+        CData/*7:0*/ check_b__DOT__o_signal;
+        CData/*0:0*/ check_b__DOT__signal_is_negative;
+        CData/*0:0*/ pipeline_M_invert_adder__DOT__clk;
+        CData/*0:0*/ pipeline_M_invert_adder__DOT__rst;
+        CData/*0:0*/ pipeline_M_invert_adder__DOT__clk_en;
+        CData/*1:0*/ pipeline_M_invert_adder__DOT__i_signal;
+        CData/*1:0*/ pipeline_M_invert_adder__DOT__o_signal;
+        CData/*0:0*/ pipeline_M_invert_out__DOT__clk;
+        CData/*0:0*/ pipeline_M_invert_out__DOT__rst;
+        CData/*0:0*/ pipeline_M_invert_out__DOT__clk_en;
+        CData/*1:0*/ pipeline_M_invert_out__DOT__i_signal;
+        CData/*1:0*/ pipeline_M_invert_out__DOT__o_signal;
+        CData/*0:0*/ pipeline_o_valid__DOT__clk;
+        CData/*0:0*/ pipeline_o_valid__DOT__rst;
+        CData/*0:0*/ pipeline_o_valid__DOT__clk_en;
+        CData/*0:0*/ pipeline_o_valid__DOT__i_signal;
+        CData/*0:0*/ pipeline_o_valid__DOT__o_signal;
+        CData/*0:0*/ pipeline_o_valid__DOT____Vlvbound_h891690be__0;
+        CData/*0:0*/ inst__DOT__CARRYCASCOUT;
+        CData/*3:0*/ inst__DOT__CARRYOUT;
+        CData/*0:0*/ inst__DOT__MULTSIGNOUT;
+        CData/*0:0*/ inst__DOT__OVERFLOW;
+        CData/*0:0*/ inst__DOT__PATTERNBDETECT;
+        CData/*0:0*/ inst__DOT__PATTERNDETECT;
+        CData/*0:0*/ inst__DOT__UNDERFLOW;
+        CData/*3:0*/ inst__DOT__ALUMODE;
+        CData/*0:0*/ inst__DOT__CARRYCASCIN;
+    };
+    struct {
+        CData/*0:0*/ inst__DOT__CARRYIN;
+        CData/*2:0*/ inst__DOT__CARRYINSEL;
+        CData/*0:0*/ inst__DOT__CEA1;
+        CData/*0:0*/ inst__DOT__CEA2;
+        CData/*0:0*/ inst__DOT__CEAD;
+        CData/*0:0*/ inst__DOT__CEALUMODE;
+        CData/*0:0*/ inst__DOT__CEB1;
+        CData/*0:0*/ inst__DOT__CEB2;
+        CData/*0:0*/ inst__DOT__CEC;
+        CData/*0:0*/ inst__DOT__CECARRYIN;
+        CData/*0:0*/ inst__DOT__CECTRL;
+        CData/*0:0*/ inst__DOT__CED;
+        CData/*0:0*/ inst__DOT__CEINMODE;
+        CData/*0:0*/ inst__DOT__CEM;
+        CData/*0:0*/ inst__DOT__CEP;
+        CData/*0:0*/ inst__DOT__CLK;
+        CData/*4:0*/ inst__DOT__INMODE;
+        CData/*0:0*/ inst__DOT__MULTSIGNIN;
+        CData/*6:0*/ inst__DOT__OPMODE;
+        CData/*0:0*/ inst__DOT__RSTA;
+        CData/*0:0*/ inst__DOT__RSTALLCARRYIN;
+        CData/*0:0*/ inst__DOT__RSTALUMODE;
+        CData/*0:0*/ inst__DOT__RSTB;
+        CData/*0:0*/ inst__DOT__RSTC;
+        CData/*0:0*/ inst__DOT__RSTCTRL;
+        CData/*0:0*/ inst__DOT__RSTD;
+        CData/*0:0*/ inst__DOT__RSTINMODE;
+        CData/*0:0*/ inst__DOT__RSTM;
+        CData/*0:0*/ inst__DOT__RSTP;
+        CData/*4:0*/ inst__DOT__qinmode_o_mux;
+        CData/*4:0*/ inst__DOT__qinmode_o_reg;
+        CData/*2:0*/ inst__DOT__qcarryinsel_o_mux;
+        CData/*2:0*/ inst__DOT__qcarryinsel_o_reg1;
+        CData/*6:0*/ inst__DOT__qopmode_o_mux;
+        CData/*6:0*/ inst__DOT__qopmode_o_reg1;
+        CData/*0:0*/ inst__DOT__qcarryin_o_reg0;
+        CData/*0:0*/ inst__DOT__qcarryin_o_reg;
+        CData/*3:0*/ inst__DOT__qalumode_o_mux;
+        CData/*3:0*/ inst__DOT__qalumode_o_reg1;
+        CData/*0:0*/ inst__DOT__invalid_opmode;
+        CData/*0:0*/ inst__DOT__opmode_valid_flag;
+        CData/*0:0*/ inst__DOT__ping_opmode_drc_check;
+        CData/*0:0*/ inst__DOT__multsignout_o_mux;
+        CData/*0:0*/ inst__DOT__multsignout_o_opmode;
+        CData/*0:0*/ inst__DOT__pdet_o_mux;
+        CData/*0:0*/ inst__DOT__pdetb_o_mux;
+        CData/*3:0*/ inst__DOT__carryout_o_reg;
+        CData/*3:0*/ inst__DOT__carryout_o_mux;
+        CData/*3:0*/ inst__DOT__carryout_x_o;
+        CData/*0:0*/ inst__DOT__pdet_o;
+        CData/*0:0*/ inst__DOT__pdetb_o;
+        CData/*0:0*/ inst__DOT__pdet_o_reg1;
+        CData/*0:0*/ inst__DOT__pdet_o_reg2;
+        CData/*0:0*/ inst__DOT__pdetb_o_reg1;
+        CData/*0:0*/ inst__DOT__pdetb_o_reg2;
+        CData/*0:0*/ inst__DOT__overflow_o;
+        CData/*0:0*/ inst__DOT__underflow_o;
+        CData/*0:0*/ inst__DOT__mult_cout;
+        CData/*0:0*/ inst__DOT__tmp_carrycascout_in;
+        CData/*0:0*/ inst__DOT__carrycascout_o;
+        CData/*3:0*/ inst__DOT__carryout_o;
+        CData/*0:0*/ inst__DOT__cout0;
+        CData/*0:0*/ inst__DOT__C1;
+        CData/*0:0*/ inst__DOT__co11_lsb;
+    };
+    struct {
+        CData/*0:0*/ inst__DOT__cout1;
+        CData/*0:0*/ inst__DOT__C2;
+        CData/*0:0*/ inst__DOT__co23_lsb;
+        CData/*0:0*/ inst__DOT__cout2;
+        CData/*0:0*/ inst__DOT__C3;
+        CData/*0:0*/ inst__DOT__co35_lsb;
+        CData/*0:0*/ inst__DOT__cout3;
+        CData/*0:0*/ inst__DOT__cout4;
+        VL_OUT16(o_out0,15,0);
+        VL_OUT16(o_out1,15,0);
+        SData/*12:0*/ inst__DOT__alu_qrt1_tmp;
+        SData/*12:0*/ inst__DOT__alu_qrt2_tmp;
+        SData/*12:0*/ inst__DOT__alu_qrt3_tmp;
+        SData/*12:0*/ inst__DOT__alu_qrt4_tmp;
+        SData/*12:0*/ inst__DOT__s0;
+        SData/*12:0*/ inst__DOT__s1;
+        SData/*12:0*/ inst__DOT__s2;
+        SData/*13:0*/ inst__DOT__s3;
+        IData/*29:0*/ DSP_A;
+        IData/*17:0*/ DSP_B;
+        IData/*24:0*/ DSP_D;
+        IData/*31:0*/ pipeline_M_invert_adder__DOT__genblk1__DOT__unnamedblk1__DOT__i;
+        IData/*31:0*/ pipeline_M_invert_adder__DOT__genblk1__DOT__unnamedblk2__DOT__i;
+        IData/*31:0*/ pipeline_M_invert_out__DOT__genblk1__DOT__unnamedblk1__DOT__i;
+        IData/*31:0*/ pipeline_M_invert_out__DOT__genblk1__DOT__unnamedblk2__DOT__i;
+        IData/*31:0*/ pipeline_o_valid__DOT__genblk1__DOT__unnamedblk1__DOT__i;
+        IData/*31:0*/ pipeline_o_valid__DOT__genblk1__DOT__unnamedblk2__DOT__i;
+        IData/*29:0*/ inst__DOT__ACOUT;
+        IData/*17:0*/ inst__DOT__BCOUT;
+        IData/*29:0*/ inst__DOT__A;
+        IData/*29:0*/ inst__DOT__ACIN;
+        IData/*17:0*/ inst__DOT__B;
+        IData/*17:0*/ inst__DOT__BCIN;
+        IData/*24:0*/ inst__DOT__D;
+        IData/*29:0*/ inst__DOT__a_o_mux;
+        IData/*29:0*/ inst__DOT__qa_o_mux;
+        IData/*29:0*/ inst__DOT__qa_o_reg1;
+        IData/*29:0*/ inst__DOT__qa_o_reg2;
+        IData/*29:0*/ inst__DOT__qacout_o_mux;
+        IData/*24:0*/ inst__DOT__a_preaddsub;
+        IData/*17:0*/ inst__DOT__b_o_mux;
+        IData/*17:0*/ inst__DOT__qb_o_mux;
+        IData/*17:0*/ inst__DOT__qb_o_reg1;
+        IData/*17:0*/ inst__DOT__qb_o_reg2;
+        IData/*17:0*/ inst__DOT__qbcout_o_mux;
+        IData/*24:0*/ inst__DOT__d_o_mux;
+        IData/*24:0*/ inst__DOT__qd_o_mux;
+        IData/*24:0*/ inst__DOT__qd_o_reg1;
+        IData/*24:0*/ inst__DOT__alu_hlf1_tmp;
+        IData/*24:0*/ inst__DOT__alu_hlf2_tmp;
+        IData/*24:0*/ inst__DOT__ad_addsub;
+        IData/*24:0*/ inst__DOT__ad_mult;
+        IData/*24:0*/ inst__DOT__qad_o_reg1;
+        IData/*24:0*/ inst__DOT__qad_o_mux;
+        IData/*17:0*/ inst__DOT__b_mult;
+        IData/*24:0*/ inst__DOT____VdfgTmp_he8c6bcf9__0;
+        QData/*47:0*/ DSP_C;
+        QData/*47:0*/ DSP_P;
+        QData/*47:0*/ inst__DOT__P;
+        QData/*47:0*/ inst__DOT__PCOUT;
+        QData/*47:0*/ inst__DOT__C;
+        QData/*47:0*/ inst__DOT__PCIN;
+        QData/*42:0*/ inst__DOT__qmult_o_mux;
+        QData/*42:0*/ inst__DOT__qmult_o_reg;
+    };
+    struct {
+        QData/*47:0*/ inst__DOT__qc_o_mux;
+        QData/*47:0*/ inst__DOT__qc_o_reg1;
+        QData/*47:0*/ inst__DOT__qp_o_mux;
+        QData/*47:0*/ inst__DOT__qp_o_reg1;
+        QData/*47:0*/ inst__DOT__qx_o_mux;
+        QData/*47:0*/ inst__DOT__qy_o_mux;
+        QData/*47:0*/ inst__DOT__qz_o_mux;
+        QData/*48:0*/ inst__DOT__alu_full_tmp;
+        QData/*47:0*/ inst__DOT__the_pattern;
+        QData/*47:0*/ inst__DOT__the_mask;
+        QData/*42:0*/ inst__DOT__mult_o;
+        QData/*47:0*/ inst__DOT__y_mac_cascd;
+        QData/*47:0*/ inst__DOT__co;
+        QData/*47:0*/ inst__DOT__s;
+        QData/*47:0*/ inst__DOT__comux;
+        QData/*47:0*/ inst__DOT__smux;
+        QData/*47:0*/ inst__DOT__alu_o;
+        QData/*47:0*/ inst__DOT____VdfgTmp_h52be7c85__0;
+        VlUnpacked<CData/*1:0*/, 2> pipeline_M_invert_adder__DOT__signal_reg;
+        VlUnpacked<CData/*1:0*/, 2> pipeline_M_invert_out__DOT__signal_reg;
+        VlUnpacked<CData/*0:0*/, 6> pipeline_o_valid__DOT__signal_reg;
+    };
+
+    // INTERNAL VARIABLES
+    Vtop__Syms* const vlSymsp;
+
+    // PARAMETERS
+    static constexpr CData/*7:0*/ LOCATION = 0U;
+    static constexpr CData/*3:0*/ inst__DOT__IS_ALUMODE_INVERTED = 0U;
+    static constexpr CData/*0:0*/ inst__DOT__IS_CARRYIN_INVERTED = 0U;
+    static constexpr CData/*0:0*/ inst__DOT__IS_CLK_INVERTED = 0U;
+    static constexpr CData/*4:0*/ inst__DOT__IS_INMODE_INVERTED = 0U;
+    static constexpr CData/*6:0*/ inst__DOT__IS_OPMODE_INVERTED = 0U;
+    static constexpr IData/*31:0*/ IWIDTH = 8U;
+    static constexpr IData/*31:0*/ OWIDTH = 0x00000010U;
+    static constexpr IData/*31:0*/ check_a0__DOT__WIDTH = 8U;
+    static constexpr IData/*31:0*/ check_b__DOT__WIDTH = 8U;
+    static constexpr IData/*31:0*/ pipeline_M_invert_adder__DOT__WIDTH = 2U;
+    static constexpr IData/*31:0*/ pipeline_M_invert_adder__DOT__DEPTH = 2U;
+    static constexpr IData/*31:0*/ pipeline_M_invert_out__DOT__WIDTH = 2U;
+    static constexpr IData/*31:0*/ pipeline_M_invert_out__DOT__DEPTH = 2U;
+    static constexpr IData/*31:0*/ pipeline_o_valid__DOT__WIDTH = 1U;
+    static constexpr IData/*31:0*/ pipeline_o_valid__DOT__DEPTH = 6U;
+    static constexpr IData/*31:0*/ inst__DOT__ACASCREG = 1U;
+    static constexpr IData/*31:0*/ inst__DOT__ADREG = 1U;
+    static constexpr IData/*31:0*/ inst__DOT__ALUMODEREG = 0U;
+    static constexpr IData/*31:0*/ inst__DOT__AREG = 1U;
+    static constexpr IData/*31:0*/ inst__DOT__BCASCREG = 1U;
+    static constexpr IData/*31:0*/ inst__DOT__BREG = 2U;
+    static constexpr IData/*31:0*/ inst__DOT__CARRYINREG = 0U;
+    static constexpr IData/*31:0*/ inst__DOT__CARRYINSELREG = 0U;
+    static constexpr IData/*31:0*/ inst__DOT__CREG = 1U;
+    static constexpr IData/*31:0*/ inst__DOT__DREG = 1U;
+    static constexpr IData/*31:0*/ inst__DOT__INMODEREG = 0U;
+    static constexpr IData/*31:0*/ inst__DOT__MREG = 1U;
+    static constexpr IData/*31:0*/ inst__DOT__OPMODEREG = 0U;
+    static constexpr IData/*31:0*/ inst__DOT__PREG = 1U;
+    static constexpr IData/*31:0*/ inst__DOT__SEL_MASK = 0x4d41534bU;
+    static constexpr IData/*31:0*/ inst__DOT__USE_DPORT = 0x54525545U;
+    static constexpr VlWide<3>/*71:0*/ inst__DOT__USE_PATTERN_DETECT = {{
+        0x54444554, 0x4f5f5041, 0x0000004e
+    }};
+    static constexpr IData/*31:0*/ inst__DOT__MAX_ACOUT = 0x0000001eU;
+    static constexpr IData/*31:0*/ inst__DOT__MAX_BCOUT = 0x00000012U;
+    static constexpr IData/*31:0*/ inst__DOT__MAX_CARRYOUT = 4U;
+    static constexpr IData/*31:0*/ inst__DOT__MAX_P = 0x00000030U;
+    static constexpr IData/*31:0*/ inst__DOT__MAX_PCOUT = 0x00000030U;
+    static constexpr IData/*31:0*/ inst__DOT__MAX_A = 0x0000001eU;
+    static constexpr IData/*31:0*/ inst__DOT__MAX_ACIN = 0x0000001eU;
+    static constexpr IData/*31:0*/ inst__DOT__MAX_ALUMODE = 4U;
+    static constexpr IData/*31:0*/ inst__DOT__MAX_A_MULT = 0x00000019U;
+    static constexpr IData/*31:0*/ inst__DOT__MAX_B = 0x00000012U;
+    static constexpr IData/*31:0*/ inst__DOT__MAX_B_MULT = 0x00000012U;
+    static constexpr IData/*31:0*/ inst__DOT__MAX_BCIN = 0x00000012U;
+    static constexpr IData/*31:0*/ inst__DOT__MAX_C = 0x00000030U;
+    static constexpr IData/*31:0*/ inst__DOT__MAX_CARRYINSEL = 3U;
+    static constexpr IData/*31:0*/ inst__DOT__MAX_D = 0x00000019U;
+    static constexpr IData/*31:0*/ inst__DOT__MAX_INMODE = 5U;
+    static constexpr IData/*31:0*/ inst__DOT__MAX_OPMODE = 7U;
+    static constexpr IData/*31:0*/ inst__DOT__MAX_PCIN = 0x00000030U;
+    static constexpr IData/*31:0*/ inst__DOT__MAX_ALU_FULL = 0x00000030U;
+    static constexpr IData/*31:0*/ inst__DOT__MAX_ALU_HALF = 0x00000018U;
+    static constexpr IData/*31:0*/ inst__DOT__MAX_ALU_QUART = 0x0000000cU;
+    static constexpr IData/*31:0*/ inst__DOT__MSB_ACOUT = 0x0000001dU;
+    static constexpr IData/*31:0*/ inst__DOT__MSB_BCOUT = 0x00000011U;
+    static constexpr IData/*31:0*/ inst__DOT__MSB_CARRYOUT = 3U;
+    static constexpr IData/*31:0*/ inst__DOT__MSB_P = 0x0000002fU;
+    static constexpr IData/*31:0*/ inst__DOT__MSB_PCOUT = 0x0000002fU;
+    static constexpr IData/*31:0*/ inst__DOT__MSB_A = 0x0000001dU;
+    static constexpr IData/*31:0*/ inst__DOT__MSB_ACIN = 0x0000001dU;
+    static constexpr IData/*31:0*/ inst__DOT__MSB_ALUMODE = 3U;
+    static constexpr IData/*31:0*/ inst__DOT__MSB_A_MULT = 0x00000018U;
+    static constexpr IData/*31:0*/ inst__DOT__MSB_B = 0x00000011U;
+    static constexpr IData/*31:0*/ inst__DOT__MSB_B_MULT = 0x00000011U;
+    static constexpr IData/*31:0*/ inst__DOT__MSB_BCIN = 0x00000011U;
+    static constexpr IData/*31:0*/ inst__DOT__MSB_C = 0x0000002fU;
+    static constexpr IData/*31:0*/ inst__DOT__MSB_CARRYINSEL = 2U;
+    static constexpr IData/*31:0*/ inst__DOT__MSB_D = 0x00000018U;
+    static constexpr IData/*31:0*/ inst__DOT__MSB_INMODE = 4U;
+    static constexpr IData/*31:0*/ inst__DOT__MSB_OPMODE = 6U;
+    static constexpr IData/*31:0*/ inst__DOT__MSB_PCIN = 0x0000002fU;
+    static constexpr IData/*31:0*/ inst__DOT__MSB_ALU_FULL = 0x0000002fU;
+    static constexpr IData/*31:0*/ inst__DOT__MSB_ALU_HALF = 0x00000017U;
+    static constexpr IData/*31:0*/ inst__DOT__MSB_ALU_QUART = 0x0000000bU;
+    static constexpr IData/*31:0*/ inst__DOT__SHIFT_MUXZ = 0x00000011U;
+    static constexpr QData/*63:0*/ inst__DOT__AUTORESET_PATDET = 0x4e4f5f5245534554ULL;
+    static constexpr QData/*47:0*/ inst__DOT__A_INPUT = 0x0000444952454354ULL;
+    static constexpr QData/*47:0*/ inst__DOT__B_INPUT = 0x0000444952454354ULL;
+    static constexpr QData/*55:0*/ inst__DOT__SEL_PATTERN = 0x005041545445524eULL;
+    static constexpr QData/*63:0*/ inst__DOT__USE_MULT = 0x4d554c5449504c59ULL;
+    static constexpr QData/*39:0*/ inst__DOT__USE_SIMD = 0x0000004f4e453438ULL;
+    static constexpr QData/*47:0*/ inst__DOT__MASK = 0x00003fffffffffffULL;
+    static constexpr QData/*47:0*/ inst__DOT__PATTERN = 0ULL;
+
+    // CONSTRUCTORS
+    Vtop_double_mult_one_dsp(Vtop__Syms* symsp, const char* v__name);
+    ~Vtop_double_mult_one_dsp();
+    VL_UNCOPYABLE(Vtop_double_mult_one_dsp);
+
+    // INTERNAL METHODS
+    void __Vconfigure(bool first);
+};
+
+
+#endif  // guard

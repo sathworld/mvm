@@ -1,0 +1,12 @@
+<testsuites name="results">
+  <testsuite name="all" package="all">
+    <property name="random_seed" value="1753237393" />
+    <testcase name="test_latency_verification" classname="test_dot8_2lanes" file="/mnt/d/Labs/327/lab4-tb/dot8_2lanes/test_dot8_2lanes.py" lineno="77" time="0.020055532455444336" sim_time_ns="310.001" ratio_time="15457.131377025404" />
+    <testcase name="test_basic_functionality" classname="test_dot8_2lanes" file="/mnt/d/Labs/327/lab4-tb/dot8_2lanes/test_dot8_2lanes.py" lineno="126" time="0.005158901214599609" sim_time_ns="420.001" ratio_time="81412.87893076993" />
+    <testcase name="test_negative_values" classname="test_dot8_2lanes" file="/mnt/d/Labs/327/lab4-tb/dot8_2lanes/test_dot8_2lanes.py" lineno="173" time="0.003710031509399414" sim_time_ns="320.001" ratio_time="86252.90625949489" />
+    <testcase name="test_independent_lanes" classname="test_dot8_2lanes" file="/mnt/d/Labs/327/lab4-tb/dot8_2lanes/test_dot8_2lanes.py" lineno="202" time="0.004590749740600586" sim_time_ns="320.001" ratio_time="69705.60759823422" />
+    <testcase name="test_pipeline_operation" classname="test_dot8_2lanes" file="/mnt/d/Labs/327/lab4-tb/dot8_2lanes/test_dot8_2lanes.py" lineno="231" time="0.009192705154418945" sim_time_ns="410.0010000000002" ratio_time="44600.69077739453" />
+    <testcase name="test_comprehensive_random" classname="test_dot8_2lanes" file="/mnt/d/Labs/327/lab4-tb/dot8_2lanes/test_dot8_2lanes.py" lineno="299" time="1.164278507232666" sim_time_ns="20310.001" ratio_time="17444.280619998863" />
+    <testcase name="test_edge_cases" classname="test_dot8_2lanes" file="/mnt/d/Labs/327/lab4-tb/dot8_2lanes/test_dot8_2lanes.py" lineno="371" time="0.005624055862426758" sim_time_ns="420.0010000000002" ratio_time="74679.37913027262" />
+  </testsuite>
+</testsuites>

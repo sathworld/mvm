@@ -1,0 +1,301 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenRun Id="impl_1" LaunchPart="xc7z020clg400-1" LaunchTime="1753749488">
+  <File Type="REPORTS-TCL" Name="mvm_reports.tcl"/>
+  <File Type="ROUTE-PWR-SUM" Name="mvm_power_summary_routed.pb"/>
+  <File Type="BITSTR-MMI" Name="mvm.mmi"/>
+  <File Type="OPT-DRC" Name="mvm_drc_opted.rpt"/>
+  <File Type="BG-DRC" Name="mvm.drc"/>
+  <File Type="ROUTE-STATUS-PB" Name="mvm_route_status.pb"/>
+  <File Type="BG-BGN" Name="mvm.bgn"/>
+  <File Type="PLACE-UTIL" Name="mvm_utilization_placed.rpt"/>
+  <File Type="PLACE-UTIL-PB" Name="mvm_utilization_placed.pb"/>
+  <File Type="PLACE-IO" Name="mvm_io_placed.rpt"/>
+  <File Type="BG-BIN" Name="mvm.bin"/>
+  <File Type="PLACE-CTRL" Name="mvm_control_sets_placed.rpt"/>
+  <File Type="ROUTE-PWR-RPX" Name="mvm_power_routed.rpx"/>
+  <File Type="ROUTE-DCP" Name="mvm_routed.dcp"/>
+  <File Type="BITSTR-MSK" Name="mvm.msk"/>
+  <File Type="BITSTR-RBT" Name="mvm.rbt"/>
+  <File Type="ROUTE-TIMINGSUMMARY" Name="mvm_timing_summary_routed.rpt"/>
+  <File Type="ROUTE-TIMING-RPX" Name="mvm_timing_summary_routed.rpx"/>
+  <File Type="ROUTE-STATUS" Name="mvm_route_status.rpt"/>
+  <File Type="PA-TCL" Name="mvm.tcl"/>
+  <File Type="ROUTE-PWR" Name="mvm_power_routed.rpt"/>
+  <File Type="ROUTE-DRC" Name="mvm_drc_routed.rpt"/>
+  <File Type="ROUTE-DRC-RPX" Name="mvm_drc_routed.rpx"/>
+  <File Type="ROUTE-DRC-PB" Name="mvm_drc_routed.pb"/>
+  <File Type="BITSTR-SYSDEF" Name="mvm.sysdef"/>
+  <File Type="ROUTE-METHODOLOGY-DRC" Name="mvm_methodology_drc_routed.rpt"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-RPX" Name="mvm_methodology_drc_routed.rpx"/>
+  <File Type="BITSTR-LTX" Name="debug_nets.ltx"/>
+  <File Type="BITSTR-LTX" Name="mvm.ltx"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-PB" Name="mvm_methodology_drc_routed.pb"/>
+  <File Type="ROUTE-SIMILARITY" Name="mvm_incremental_reuse_routed.rpt"/>
+  <File Type="RDI-RDI" Name="mvm.vdi"/>
+  <File Type="ROUTE-CLK" Name="mvm_clock_utilization_routed.rpt"/>
+  <File Type="ROUTE-BUS-SKEW" Name="mvm_bus_skew_routed.rpt"/>
+  <File Type="ROUTE-BUS-SKEW-RPX" Name="mvm_bus_skew_routed.rpx"/>
+  <File Type="ROUTE-BUS-SKEW-PB" Name="mvm_bus_skew_routed.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING" Name="mvm_timing_summary_postroute_physopted.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-RPX" Name="mvm_timing_summary_postroute_physopted.rpx"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-PB" Name="mvm_timing_summary_postroute_physopted.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW" Name="mvm_bus_skew_postroute_physopted.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-RPX" Name="mvm_bus_skew_postroute_physopted.rpx"/>
+  <File Type="BG-BIT" Name="mvm.bit"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-PB" Name="mvm_bus_skew_postroute_physopted.pb"/>
+  <File Type="BITSTR-NKY" Name="mvm.nky"/>
+  <File Type="BITSTR-BMM" Name="mvm_bd.bmm"/>
+  <File Type="WBT-USG" Name="usage_statistics_webtalk.html"/>
+  <File Type="OPT-HWDEF" Name="mvm.hwdef"/>
+  <File Type="PLACE-PRE-SIMILARITY" Name="mvm_incremental_reuse_pre_placed.rpt"/>
+  <File Type="ROUTE-ERROR-DCP" Name="mvm_routed_error.dcp"/>
+  <File Type="ROUTE-BLACKBOX-DCP" Name="mvm_routed_bb.dcp"/>
+  <File Type="ROUTE-TIMING-PB" Name="mvm_timing_summary_routed.pb"/>
+  <File Type="OPT-DCP" Name="mvm_opt.dcp"/>
+  <File Type="PLACE-DCP" Name="mvm_placed.dcp"/>
+  <File Type="PWROPT-DCP" Name="mvm_pwropt.dcp"/>
+  <File Type="POSTPLACE-PWROPT-DCP" Name="mvm_postplace_pwropt.dcp"/>
+  <File Type="PHYSOPT-DCP" Name="mvm_physopt.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-DCP" Name="mvm_postroute_physopt.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-BLACKBOX-DCP" Name="mvm_postroute_physopt_bb.dcp"/>
+  <File Type="PDI-FILE" Name="mvm.pdi"/>
+  <File Type="BOOT-PDI-FILE" Name="mvm_boot.pdi"/>
+  <File Type="PL-PDI-FILE" Name="mvm_pld.pdi"/>
+  <File Type="RCFI_FILE" Name="mvm.rcfi"/>
+  <File Type="CFI_FILE" Name="mvm.cfi"/>
+  <File Type="RNPI_FILE" Name="mvm.rnpi"/>
+  <File Type="NPI_FILE" Name="mvm.npi"/>
+  <File Type="RBD_FILE" Name="mvm.rbd"/>
+  <File Type="ROUTE-RQS" Name="mvm_routed.rqs"/>
+  <File Type="POSTROUTE-PHYSOPT-RQS" Name="mvm_postroute_physopted.rqs"/>
+  <File Type="ROUTE-RQS-RPT" Name="route_report_qor_suggestions_0.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-RQS-RPT" Name="postroute_physopt_report_qor_suggestions_0.rpt"/>
+  <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1" RelGenDir="$PGENDIR/sources_1">
+    <Filter Type="Srcs"/>
+    <File Path="$PSRCDIR/sources_1/imports/lab4/accum.sv">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../group63-lab/lab4/accum.sv"/>
+        <Attr Name="ImportTime" Val="1753688908"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/lab4/adder_tree_ternary_more_lut_less_reg.sv">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../group63-lab/lab4/adder_tree_ternary_more_lut_less_reg.sv"/>
+        <Attr Name="ImportTime" Val="1753237104"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/lab4/check_sign_invert_if_negative.sv">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../group63-lab/lab4/check_sign_invert_if_negative.sv"/>
+        <Attr Name="ImportTime" Val="1753033734"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/lab4/check_sign_negate_if_negative.sv">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../group63-lab/lab4/check_sign_negate_if_negative.sv"/>
+        <Attr Name="ImportTime" Val="1753033741"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/lab4/ctrl.sv">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../group63-lab/lab4/ctrl.sv"/>
+        <Attr Name="ImportTime" Val="1753688319"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/lab4/dot8.sv">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../group63-lab/lab4/dot8.sv"/>
+        <Attr Name="ImportTime" Val="1753033753"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/lab4/dot8_2lanes.sv">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../group63-lab/lab4/dot8_2lanes.sv"/>
+        <Attr Name="ImportTime" Val="1753033747"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/lab4/double_mult_one_dsp.sv">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../group63-lab/lab4/double_mult_one_dsp.sv"/>
+        <Attr Name="ImportTime" Val="1753235432"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/lab4/mem.sv">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../group63-lab/lab4/mem.sv"/>
+        <Attr Name="ImportTime" Val="1753658757"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/lab4/mem_mod.sv">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../group63-lab/lab4/mem_mod.sv"/>
+        <Attr Name="ImportTime" Val="1753745321"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/lab4/signal_pipeline.sv">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../group63-lab/lab4/signal_pipeline.sv"/>
+        <Attr Name="ImportTime" Val="1753743526"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/lab4/mvm.sv">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../group63-lab/lab4/mvm.sv"/>
+        <Attr Name="ImportTime" Val="1753744956"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/lab4/a_mult_b_then_add_c_blue.sv">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/../group63-lab/lab4/a_mult_b_then_add_c_blue.sv"/>
+        <Attr Name="ImportTime" Val="1753033682"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/lab4/a_mult_b_then_add_c_cyan.sv">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/../group63-lab/lab4/a_mult_b_then_add_c_cyan.sv"/>
+        <Attr Name="ImportTime" Val="1753033691"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/lab4/a_mult_b_then_add_c_general.sv">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/../group63-lab/lab4/a_mult_b_then_add_c_general.sv"/>
+        <Attr Name="ImportTime" Val="1753033700"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/lab4/a_mult_b_then_add_c_green.sv">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/../group63-lab/lab4/a_mult_b_then_add_c_green.sv"/>
+        <Attr Name="ImportTime" Val="1753033703"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/lab4/a_mult_b_then_add_c_orange.sv">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/../group63-lab/lab4/a_mult_b_then_add_c_orange.sv"/>
+        <Attr Name="ImportTime" Val="1753033708"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/lab4/mult_add_cyan_green.sv">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/../group63-lab/lab4/mult_add_cyan_green.sv"/>
+        <Attr Name="ImportTime" Val="1752971671"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/lab4/mult_add_orange_green.sv">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/../group63-lab/lab4/mult_add_orange_green.sv"/>
+        <Attr Name="ImportTime" Val="1752971668"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/lab4/pipeline_ab_general.sv">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/../group63-lab/lab4/pipeline_ab_general.sv"/>
+        <Attr Name="ImportTime" Val="1752184779"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="DesignMode" Val="RTL"/>
+      <Option Name="TopModule" Val="mvm"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="constrs_in" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1" RelGenDir="$PGENDIR/constrs_1">
+    <Filter Type="Constrs"/>
+    <File Path="$PSRCDIR/constrs_1/imports/lab4/constraints.xdc">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../lab-starters/lab4/constraints.xdc"/>
+        <Attr Name="ImportTime" Val="1753745553"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="ConstrsType" Val="XDC"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="utils" Type="Utils" RelSrcDir="$PSRCDIR/utils_1" RelGenDir="$PGENDIR/utils_1">
+    <Filter Type="Utils"/>
+    <Config>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <Strategy Version="1" Minor="2">
+    <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2024"/>
+    <Step Id="init_design"/>
+    <Step Id="opt_design"/>
+    <Step Id="power_opt_design"/>
+    <Step Id="place_design"/>
+    <Step Id="post_place_power_opt_design"/>
+    <Step Id="phys_opt_design"/>
+    <Step Id="route_design"/>
+    <Step Id="post_route_phys_opt_design"/>
+    <Step Id="write_bitstream"/>
+    <Step Id="write_device_image"/>
+  </Strategy>
+</GenRun>

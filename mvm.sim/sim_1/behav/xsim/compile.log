@@ -1,0 +1,26 @@
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Labs/327/group63-lab/lab4/accum.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module accum
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Labs/327/group63-lab/lab4/adder_tree_ternary_more_lut_less_reg.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module adder_tree_ternary_more_lut_less_reg
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Labs/327/group63-lab/lab4/check_sign_invert_if_negative.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module check_sign_invert_if_negative
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Labs/327/group63-lab/lab4/check_sign_negate_if_negative.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module check_sign_negate_if_negative
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Labs/327/group63-lab/lab4/ctrl.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ctrl
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Labs/327/group63-lab/lab4/dot8.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module dot8
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Labs/327/group63-lab/lab4/dot8_2lanes.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module dot8_2lanes
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Labs/327/group63-lab/lab4/double_mult_one_dsp.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module double_mult_one_dsp
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Labs/327/group63-lab/lab4/mem.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mem
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Labs/327/group63-lab/lab4/mem_mod.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mem_mod
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Labs/327/group63-lab/lab4/mvm.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mvm
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Labs/327/group63-lab/lab4/signal_pipeline.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module signal_pipeline
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Labs/327/lab-starters/lab4/tb/mvm_tb.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mvm_tb

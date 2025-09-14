@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenRun Id="synth_1" LaunchPart="xc7z020clg400-1" LaunchTime="1753749488">
+  <File Type="REPORTS-TCL" Name="mvm_reports.tcl"/>
+  <File Type="RDS-UTIL" Name="mvm_utilization_synth.rpt"/>
+  <File Type="RDS-UTIL-PB" Name="mvm_utilization_synth.pb"/>
+  <File Type="PA-TCL" Name="mvm.tcl"/>
+  <File Type="RDS-RDS" Name="mvm.vds"/>
+  <File Type="RDS-DCP" Name="mvm.dcp"/>
+  <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1" RelGenDir="$PGENDIR/sources_1">
+    <Filter Type="Srcs"/>
+    <File Path="$PSRCDIR/sources_1/imports/lab4/accum.sv">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../group63-lab/lab4/accum.sv"/>
+        <Attr Name="ImportTime" Val="1753688908"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/lab4/adder_tree_ternary_more_lut_less_reg.sv">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../group63-lab/lab4/adder_tree_ternary_more_lut_less_reg.sv"/>
+        <Attr Name="ImportTime" Val="1753237104"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/lab4/check_sign_invert_if_negative.sv">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../group63-lab/lab4/check_sign_invert_if_negative.sv"/>
+        <Attr Name="ImportTime" Val="1753033734"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/lab4/check_sign_negate_if_negative.sv">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../group63-lab/lab4/check_sign_negate_if_negative.sv"/>
+        <Attr Name="ImportTime" Val="1753033741"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/lab4/ctrl.sv">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../group63-lab/lab4/ctrl.sv"/>
+        <Attr Name="ImportTime" Val="1753688319"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/lab4/dot8.sv">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../group63-lab/lab4/dot8.sv"/>
+        <Attr Name="ImportTime" Val="1753033753"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/lab4/dot8_2lanes.sv">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../group63-lab/lab4/dot8_2lanes.sv"/>
+        <Attr Name="ImportTime" Val="1753033747"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/lab4/double_mult_one_dsp.sv">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../group63-lab/lab4/double_mult_one_dsp.sv"/>
+        <Attr Name="ImportTime" Val="1753235432"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/lab4/mem.sv">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../group63-lab/lab4/mem.sv"/>
+        <Attr Name="ImportTime" Val="1753658757"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/lab4/mem_mod.sv">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../group63-lab/lab4/mem_mod.sv"/>
+        <Attr Name="ImportTime" Val="1753745321"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/lab4/signal_pipeline.sv">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../group63-lab/lab4/signal_pipeline.sv"/>
+        <Attr Name="ImportTime" Val="1753743526"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/lab4/mvm.sv">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../group63-lab/lab4/mvm.sv"/>
+        <Attr Name="ImportTime" Val="1753744956"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/lab4/a_mult_b_then_add_c_blue.sv">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/../group63-lab/lab4/a_mult_b_then_add_c_blue.sv"/>
+        <Attr Name="ImportTime" Val="1753033682"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/lab4/a_mult_b_then_add_c_cyan.sv">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/../group63-lab/lab4/a_mult_b_then_add_c_cyan.sv"/>
+        <Attr Name="ImportTime" Val="1753033691"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/lab4/a_mult_b_then_add_c_general.sv">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/../group63-lab/lab4/a_mult_b_then_add_c_general.sv"/>
+        <Attr Name="ImportTime" Val="1753033700"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/lab4/a_mult_b_then_add_c_green.sv">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/../group63-lab/lab4/a_mult_b_then_add_c_green.sv"/>
+        <Attr Name="ImportTime" Val="1753033703"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/lab4/a_mult_b_then_add_c_orange.sv">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/../group63-lab/lab4/a_mult_b_then_add_c_orange.sv"/>
+        <Attr Name="ImportTime" Val="1753033708"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/lab4/mult_add_cyan_green.sv">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/../group63-lab/lab4/mult_add_cyan_green.sv"/>
+        <Attr Name="ImportTime" Val="1752971671"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/lab4/mult_add_orange_green.sv">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/../group63-lab/lab4/mult_add_orange_green.sv"/>
+        <Attr Name="ImportTime" Val="1752971668"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/lab4/pipeline_ab_general.sv">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/../group63-lab/lab4/pipeline_ab_general.sv"/>
+        <Attr Name="ImportTime" Val="1752184779"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="DesignMode" Val="RTL"/>
+      <Option Name="TopModule" Val="mvm"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="constrs_in" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1" RelGenDir="$PGENDIR/constrs_1">
+    <Filter Type="Constrs"/>
+    <File Path="$PSRCDIR/constrs_1/imports/lab4/constraints.xdc">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../lab-starters/lab4/constraints.xdc"/>
+        <Attr Name="ImportTime" Val="1753745553"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="ConstrsType" Val="XDC"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="utils" Type="Utils" RelSrcDir="$PSRCDIR/utils_1" RelGenDir="$PGENDIR/utils_1">
+    <Filter Type="Utils"/>
+    <Config>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <Strategy Version="1" Minor="2">
+    <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2024"/>
+    <Step Id="synth_design">
+      <Option Id="MoreOptsStr"><![CDATA[-mode out_of_context]]></Option>
+    </Step>
+  </Strategy>
+</GenRun>

@@ -1,0 +1,21 @@
+# compile verilog/system verilog design source files
+sv xil_defaultlib  \
+"../../../../../group63-lab/lab4/accum.sv" \
+"../../../../../group63-lab/lab4/adder_tree_ternary_more_lut_less_reg.sv" \
+"../../../../../group63-lab/lab4/check_sign_invert_if_negative.sv" \
+"../../../../../group63-lab/lab4/check_sign_negate_if_negative.sv" \
+"../../../../../group63-lab/lab4/ctrl.sv" \
+"../../../../../group63-lab/lab4/dot8.sv" \
+"../../../../../group63-lab/lab4/dot8_2lanes.sv" \
+"../../../../../group63-lab/lab4/double_mult_one_dsp.sv" \
+"../../../../../group63-lab/lab4/mem.sv" \
+"../../../../../group63-lab/lab4/mem_mod.sv" \
+"../../../../../group63-lab/lab4/mvm.sv" \
+"../../../../../group63-lab/lab4/signal_pipeline.sv" \
+"../../../../../lab-starters/lab4/tb/mvm_tb.sv" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

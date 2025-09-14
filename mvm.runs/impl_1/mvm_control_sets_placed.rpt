@@ -1,0 +1,133 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.2 (win64) Build 5239630 Fri Nov 08 22:35:27 MST 2024
+| Date         : Mon Jul 28 20:44:58 2025
+| Host         : LAPTOP-DAMIR running 64-bit major release  (build 9200)
+| Command      : report_control_sets -verbose -file mvm_control_sets_placed.rpt
+| Design       : mvm
+| Device       : xc7z020
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Control Set Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Histogram
+3. Flip-Flop Distribution
+4. Detailed Control Set Information
+
+1. Summary
+----------
+
++----------------------------------------------------------+-------+
+|                          Status                          | Count |
++----------------------------------------------------------+-------+
+| Total control sets                                       |    55 |
+|    Minimum number of control sets                        |    55 |
+|    Addition due to synthesis replication                 |     0 |
+|    Addition due to physical synthesis replication        |     0 |
+| Unused register locations in slices containing registers |   327 |
++----------------------------------------------------------+-------+
+* Control sets can be merged at opt_design using control_set_merge or merge_equivalent_drivers
+** Run report_qor_suggestions for automated merging and remapping suggestions
+
+
+2. Histogram
+------------
+
++--------------------+-------+
+|       Fanout       | Count |
++--------------------+-------+
+| Total control sets |    55 |
+| >= 0 to < 4        |     0 |
+| >= 4 to < 6        |     0 |
+| >= 6 to < 8        |     0 |
+| >= 8 to < 10       |     0 |
+| >= 10 to < 12      |     1 |
+| >= 12 to < 14      |     0 |
+| >= 14 to < 16      |     0 |
+| >= 16              |    54 |
++--------------------+-------+
+* Control sets can be remapped at either synth_design or opt_design
+
+
+3. Flip-Flop Distribution
+-------------------------
+
++--------------+-----------------------+------------------------+-----------------+--------------+
+| Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
++--------------+-----------------------+------------------------+-----------------+--------------+
+| No           | No                    | No                     |               0 |            0 |
+| No           | No                    | Yes                    |               0 |            0 |
+| No           | Yes                   | No                     |           38761 |         7587 |
+| Yes          | No                    | No                     |               0 |            0 |
+| Yes          | No                    | Yes                    |               0 |            0 |
+| Yes          | Yes                   | No                     |            1416 |          392 |
++--------------+-----------------------+------------------------+-----------------+--------------+
+
+
+4. Detailed Control Set Information
+-----------------------------------
+
++--------------+-----------------------------------------------+------------------+------------------+----------------+--------------+
+| Clock Signal |                 Enable Signal                 | Set/Reset Signal | Slice Load Count | Bel Load Count | Bels / Slice |
++--------------+-----------------------------------------------+------------------+------------------+----------------+--------------+
+|  clk         | ctrl_inst/down_counter_mat[9]_i_1_n_0         | rst              |                4 |             10 |         2.50 |
+|  clk         | lane[23].valid_pipeline_accum/signal_reg[1]_1 | rst              |                7 |             26 |         3.71 |
+|  clk         | lane[20].valid_pipeline_accum/signal_reg[1]_1 | rst              |                7 |             26 |         3.71 |
+|  clk         | lane[0].valid_pipeline_accum/signal_reg[1]_1  | rst              |                7 |             26 |         3.71 |
+|  clk         | lane[25].valid_pipeline_accum/signal_reg[1]_1 | rst              |                7 |             26 |         3.71 |
+|  clk         | lane[24].valid_pipeline_accum/signal_reg[1]_1 | rst              |                7 |             26 |         3.71 |
+|  clk         | lane[27].valid_pipeline_accum/signal_reg[1]_1 | rst              |                7 |             26 |         3.71 |
+|  clk         | lane[11].valid_pipeline_accum/signal_reg[1]_1 | rst              |                7 |             26 |         3.71 |
+|  clk         | lane[2].valid_pipeline_accum/signal_reg[1]_1  | rst              |                7 |             26 |         3.71 |
+|  clk         | lane[28].valid_pipeline_accum/signal_reg[1]_1 | rst              |                7 |             26 |         3.71 |
+|  clk         | lane[29].valid_pipeline_accum/signal_reg[1]_1 | rst              |                7 |             26 |         3.71 |
+|  clk         | lane[26].valid_pipeline_accum/signal_reg[1]_1 | rst              |                7 |             26 |         3.71 |
+|  clk         | lane[1].valid_pipeline_accum/signal_reg[1]_1  | rst              |                7 |             26 |         3.71 |
+|  clk         | lane[33].valid_pipeline_accum/signal_reg[1]_1 | rst              |                7 |             26 |         3.71 |
+|  clk         | lane[35].valid_pipeline_accum/signal_reg[1]_1 | rst              |                7 |             26 |         3.71 |
+|  clk         | lane[31].valid_pipeline_accum/signal_reg[1]_1 | rst              |                7 |             26 |         3.71 |
+|  clk         | lane[34].valid_pipeline_accum/signal_reg[1]_1 | rst              |                7 |             26 |         3.71 |
+|  clk         | lane[30].valid_pipeline_accum/signal_reg[1]_1 | rst              |                7 |             26 |         3.71 |
+|  clk         | lane[32].valid_pipeline_accum/signal_reg[1]_1 | rst              |                7 |             26 |         3.71 |
+|  clk         | lane[37].valid_pipeline_accum/signal_reg[1]_1 | rst              |                7 |             26 |         3.71 |
+|  clk         | lane[36].valid_pipeline_accum/signal_reg[1]_1 | rst              |                7 |             26 |         3.71 |
+|  clk         | lane[12].valid_pipeline_accum/signal_reg[1]_1 | rst              |                7 |             26 |         3.71 |
+|  clk         | lane[3].valid_pipeline_accum/signal_reg[1]_1  | rst              |                7 |             26 |         3.71 |
+|  clk         | lane[38].valid_pipeline_accum/signal_reg[1]_1 | rst              |                7 |             26 |         3.71 |
+|  clk         | lane[40].valid_pipeline_accum/signal_reg[1]_1 | rst              |                7 |             26 |         3.71 |
+|  clk         | lane[39].valid_pipeline_accum/signal_reg[1]_1 | rst              |                7 |             26 |         3.71 |
+|  clk         | lane[45].valid_pipeline_accum/signal_reg[1]_1 | rst              |                7 |             26 |         3.71 |
+|  clk         | lane[41].valid_pipeline_accum/signal_reg[1]_1 | rst              |                7 |             26 |         3.71 |
+|  clk         | lane[42].valid_pipeline_accum/signal_reg[1]_1 | rst              |                7 |             26 |         3.71 |
+|  clk         | lane[13].valid_pipeline_accum/signal_reg[1]_1 | rst              |                7 |             26 |         3.71 |
+|  clk         | lane[43].valid_pipeline_accum/signal_reg[1]_1 | rst              |                7 |             26 |         3.71 |
+|  clk         | lane[44].valid_pipeline_accum/signal_reg[1]_1 | rst              |                7 |             26 |         3.71 |
+|  clk         | lane[4].valid_pipeline_accum/signal_reg[1]_1  | rst              |                7 |             26 |         3.71 |
+|  clk         | lane[48].valid_pipeline_accum/signal_reg[1]_1 | rst              |                7 |             26 |         3.71 |
+|  clk         | lane[51].valid_pipeline_accum/signal_reg[1]_1 | rst              |                7 |             26 |         3.71 |
+|  clk         | lane[46].valid_pipeline_accum/signal_reg[1]_1 | rst              |                7 |             26 |         3.71 |
+|  clk         | lane[47].valid_pipeline_accum/signal_reg[1]_1 | rst              |                7 |             26 |         3.71 |
+|  clk         | lane[49].valid_pipeline_accum/signal_reg[1]_1 | rst              |                7 |             26 |         3.71 |
+|  clk         | lane[50].valid_pipeline_accum/signal_reg[1]_1 | rst              |                7 |             26 |         3.71 |
+|  clk         | lane[7].valid_pipeline_accum/signal_reg[1]_1  | rst              |                7 |             26 |         3.71 |
+|  clk         | lane[5].valid_pipeline_accum/signal_reg[1]_1  | rst              |                7 |             26 |         3.71 |
+|  clk         | lane[9].valid_pipeline_accum/signal_reg[1]_1  | rst              |                7 |             26 |         3.71 |
+|  clk         | lane[14].valid_pipeline_accum/signal_reg[1]_1 | rst              |                7 |             26 |         3.71 |
+|  clk         | lane[6].valid_pipeline_accum/signal_reg[1]_1  | rst              |                7 |             26 |         3.71 |
+|  clk         | lane[8].valid_pipeline_accum/signal_reg[1]_1  | rst              |                7 |             26 |         3.71 |
+|  clk         | lane[10].valid_pipeline_accum/signal_reg[1]_1 | rst              |                7 |             26 |         3.71 |
+|  clk         | lane[15].valid_pipeline_accum/signal_reg[1]_1 | rst              |                7 |             26 |         3.71 |
+|  clk         | lane[18].valid_pipeline_accum/signal_reg[1]_1 | rst              |                7 |             26 |         3.71 |
+|  clk         | lane[17].valid_pipeline_accum/signal_reg[1]_1 | rst              |                7 |             26 |         3.71 |
+|  clk         | lane[19].valid_pipeline_accum/signal_reg[1]_1 | rst              |                7 |             26 |         3.71 |
+|  clk         | lane[16].valid_pipeline_accum/signal_reg[1]_1 | rst              |                7 |             26 |         3.71 |
+|  clk         | lane[21].valid_pipeline_accum/signal_reg[1]_1 | rst              |                7 |             26 |         3.71 |
+|  clk         | lane[22].valid_pipeline_accum/signal_reg[1]_1 | rst              |                7 |             26 |         3.71 |
+|  clk         | ctrl_inst/o_busy                              | rst              |               24 |             54 |         2.25 |
+|  clk         |                                               | rst              |             7587 |          38761 |         5.11 |
++--------------+-----------------------------------------------+------------------+------------------+----------------+--------------+
+
+

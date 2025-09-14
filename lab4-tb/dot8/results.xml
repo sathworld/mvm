@@ -1,0 +1,13 @@
+<testsuites name="results">
+  <testsuite name="all" package="all">
+    <property name="random_seed" value="1753392216" />
+    <testcase name="test_latency_verification" classname="test_dot8" file="/mnt/d/Labs/327/lab4-tb/dot8/test_dot8.py" lineno="73" time="0.014905214309692383" sim_time_ns="310.001" ratio_time="20798.15784992882" />
+    <testcase name="test_basic_functionality" classname="test_dot8" file="/mnt/d/Labs/327/lab4-tb/dot8/test_dot8.py" lineno="115" time="0.00870370864868164" sim_time_ns="520.001" ratio_time="59744.76180090944" />
+    <testcase name="test_negative_values" classname="test_dot8" file="/mnt/d/Labs/327/lab4-tb/dot8/test_dot8.py" lineno="168" time="0.005545854568481445" sim_time_ns="420.001" ratio_time="75732.42226490693" />
+    <testcase name="test_zero_vectors" classname="test_dot8" file="/mnt/d/Labs/327/lab4-tb/dot8/test_dot8.py" lineno="207" time="0.006991386413574219" sim_time_ns="420.001" ratio_time="60074.06473550675" />
+    <testcase name="test_invalid_input" classname="test_dot8" file="/mnt/d/Labs/327/lab4-tb/dot8/test_dot8.py" lineno="246" time="0.005478382110595703" sim_time_ns="440.0010000000002" ratio_time="80315.86536269479" />
+    <testcase name="test_pipeline_operation" classname="test_dot8" file="/mnt/d/Labs/327/lab4-tb/dot8/test_dot8.py" lineno="281" time="0.009714603424072266" sim_time_ns="410.00099999999975" ratio_time="42204.60497481959" />
+    <testcase name="test_comprehensive_random" classname="test_dot8" file="/mnt/d/Labs/327/lab4-tb/dot8/test_dot8.py" lineno="340" time="0.029668331146240234" sim_time_ns="810.0010000000002" ratio_time="27301.87269406452" />
+    <testcase name="test_edge_cases" classname="test_dot8" file="/mnt/d/Labs/327/lab4-tb/dot8/test_dot8.py" lineno="403" time="0.007806062698364258" sim_time_ns="520.0009999999997" ratio_time="66615.01708267917" />
+  </testsuite>
+</testsuites>

@@ -1,0 +1,11 @@
+<testsuites name="results">
+  <testsuite name="all" package="all">
+    <property name="random_seed" value="1752970624" />
+    <testcase name="test_double_mult_latency_and_simple_functionality" classname="test_double_mult_one_dsp" file="/mnt/d/Labs/327/lab4-tb/double_mult_one_dsp/test_double_mult_one_dsp.py" lineno="10" time="0.012904167175292969" sim_time_ns="220.001" ratio_time="17048.833683837114" />
+    <testcase name="test_double_mult_functionality_negative" classname="test_double_mult_one_dsp" file="/mnt/d/Labs/327/lab4-tb/double_mult_one_dsp/test_double_mult_one_dsp.py" lineno="69" time="0.003893613815307617" sim_time_ns="230.001" ratio_time="59071.34372077644" />
+    <testcase name="test_double_mult_functionality_m_zero" classname="test_double_mult_one_dsp" file="/mnt/d/Labs/327/lab4-tb/double_mult_one_dsp/test_double_mult_one_dsp.py" lineno="129" time="0.3086676597595215" sim_time_ns="10160.001" ratio_time="32915.66407674685" />
+    <testcase name="test_double_mult_functionality_m_one" classname="test_double_mult_one_dsp" file="/mnt/d/Labs/327/lab4-tb/double_mult_one_dsp/test_double_mult_one_dsp.py" lineno="203" time="0.2050614356994629" sim_time_ns="10220.001" ratio_time="49838.727428878374" />
+    <testcase name="test_double_mult_latency_and_functionality" classname="test_double_mult_one_dsp" file="/mnt/d/Labs/327/lab4-tb/double_mult_one_dsp/test_double_mult_one_dsp.py" lineno="294" time="2.0498902797698975" sim_time_ns="100370.001" ratio_time="48963.59673029264" />
+    <testcase name="test_corner_cases" classname="test_double_mult_one_dsp" file="/mnt/d/Labs/327/lab4-tb/double_mult_one_dsp/test_double_mult_one_dsp.py" lineno="454" time="2.22212290763855" sim_time_ns="155680.001" ratio_time="70059.1315020649" />
+  </testsuite>
+</testsuites>

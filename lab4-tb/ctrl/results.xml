@@ -1,0 +1,17 @@
+<testsuites name="results">
+  <testsuite name="all" package="all">
+    <property name="random_seed" value="1752985440" />
+    <testcase name="test_basic_operation" classname="test_ctrl" file="/mnt/d/Labs/327/lab4-tb/ctrl/test_ctrl.py" lineno="49" time="0.004650592803955078" sim_time_ns="190.001" ratio_time="40855.221690966886" />
+    <testcase name="test_basic_operation_no_asserts" classname="test_ctrl" file="/mnt/d/Labs/327/lab4-tb/ctrl/test_ctrl.py" lineno="128" time="0.003444671630859375" sim_time_ns="200.001" ratio_time="58060.97690365449" />
+    <testcase name="test_address_generation" classname="test_ctrl" file="/mnt/d/Labs/327/lab4-tb/ctrl/test_ctrl.py" lineno="200" time="0.0019478797912597656" sim_time_ns="200.00100000000003" ratio_time="102676.25389277848" />
+    <testcase name="test_control_signals" classname="test_ctrl" file="/mnt/d/Labs/327/lab4-tb/ctrl/test_ctrl.py" lineno="250" time="0.0024940967559814453" sim_time_ns="200.00099999999998" ratio_time="80189.75186922855" />
+    <testcase name="test_multiple_operations" classname="test_ctrl" file="/mnt/d/Labs/327/lab4-tb/ctrl/test_ctrl.py" lineno="303" time="0.0034477710723876953" sim_time_ns="510.0010000000001" ratio_time="147921.94414660122" />
+    <testcase name="test_edge_cases" classname="test_ctrl" file="/mnt/d/Labs/327/lab4-tb/ctrl/test_ctrl.py" lineno="343" time="0.055890798568725586" sim_time_ns="10100.001" ratio_time="180709.54895340474">
+      <failure message="Test failed with RANDOM_SEED=1752985440" />
+    </testcase>
+    <testcase name="test_start_signal_timing" classname="test_ctrl" file="/mnt/d/Labs/327/lab4-tb/ctrl/test_ctrl.py" lineno="376" time="0.0010378360748291016" sim_time_ns="90.0010000000002" ratio_time="86719.86085550215">
+      <failure message="Test failed with RANDOM_SEED=1752985440" />
+    </testcase>
+    <testcase name="test_warmup_state" classname="test_ctrl" file="/mnt/d/Labs/327/lab4-tb/ctrl/test_ctrl.py" lineno="434" time="0.0015628337860107422" sim_time_ns="200.0010000000002" ratio_time="127973.30195331821" />
+  </testsuite>
+</testsuites>

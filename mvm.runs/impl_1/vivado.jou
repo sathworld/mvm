@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Mon Jul 28 20:41:30 2025
+# Process ID         : 31316
+# Current directory  : D:/Labs/327/lab4git/lab4git.runs/impl_1
+# Command line       : vivado.exe -log mvm.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source mvm.tcl -notrace
+# Log file           : D:/Labs/327/lab4git/lab4git.runs/impl_1/mvm.vdi
+# Journal file       : D:/Labs/327/lab4git/lab4git.runs/impl_1\vivado.jou
+# Running On         : LAPTOP-DAMIR
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26100
+# Processor Detail   : AMD Ryzen 9 7940HS w/ Radeon 780M Graphics     
+# CPU Frequency      : 3993 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 16
+# Host memory        : 33618 MB
+# Swap memory        : 26843 MB
+# Total Virtual      : 60461 MB
+# Available Virtual  : 27237 MB
+#-----------------------------------------------------------
+source mvm.tcl -notrace

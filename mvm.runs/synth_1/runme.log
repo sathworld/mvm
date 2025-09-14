@@ -1,0 +1,733 @@
+
+*** Running vivado
+    with args -log mvm.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source mvm.tcl
+
+
+
+****** Vivado v2024.2 (64-bit)
+  **** SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+  **** IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+  **** SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+  **** Start of session at: Mon Jul 28 20:38:13 2025
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source mvm.tcl -notrace
+create_project: Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 619.461 ; gain = 192.152
+Command: synth_design -top mvm -part xc7z020clg400-1 -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Device 21-403] Loading part xc7z020clg400-1
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 32232
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 1323.602 ; gain = 467.023
+---------------------------------------------------------------------------------
+INFO: [Synth 8-11241] undeclared symbol 'first_fsm', assumed default net type 'wire' [D:/Labs/327/group63-lab/lab4/mvm.sv:107]
+INFO: [Synth 8-11241] undeclared symbol 'last_fsm', assumed default net type 'wire' [D:/Labs/327/group63-lab/lab4/mvm.sv:108]
+INFO: [Synth 8-6157] synthesizing module 'mvm' [D:/Labs/327/group63-lab/lab4/mvm.sv:7]
+INFO: [Synth 8-6157] synthesizing module 'signal_pipeline' [D:/Labs/327/group63-lab/lab4/signal_pipeline.sv:3]
+	Parameter WIDTH bound to: 64 - type: integer 
+	Parameter DEPTH bound to: 2 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'signal_pipeline' (0#1) [D:/Labs/327/group63-lab/lab4/signal_pipeline.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'mem_mod' [D:/Labs/327/group63-lab/lab4/mem_mod.sv:7]
+	Parameter DATAW bound to: 64 - type: integer 
+	Parameter DEPTH bound to: 512 - type: integer 
+	Parameter ADDRW bound to: 9 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'mem' [D:/Labs/327/group63-lab/lab4/mem.sv:7]
+	Parameter DATAW bound to: 64 - type: integer 
+	Parameter DEPTH bound to: 512 - type: integer 
+	Parameter ADDRW bound to: 9 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'mem' (0#1) [D:/Labs/327/group63-lab/lab4/mem.sv:7]
+INFO: [Synth 8-6155] done synthesizing module 'mem_mod' (0#1) [D:/Labs/327/group63-lab/lab4/mem_mod.sv:7]
+INFO: [Synth 8-6157] synthesizing module 'signal_pipeline__parameterized0' [D:/Labs/327/group63-lab/lab4/signal_pipeline.sv:3]
+	Parameter WIDTH bound to: 1 - type: integer 
+	Parameter DEPTH bound to: 2 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'signal_pipeline__parameterized0' (0#1) [D:/Labs/327/group63-lab/lab4/signal_pipeline.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'signal_pipeline__parameterized1' [D:/Labs/327/group63-lab/lab4/signal_pipeline.sv:3]
+	Parameter WIDTH bound to: 19 - type: integer 
+	Parameter DEPTH bound to: 2 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'signal_pipeline__parameterized1' (0#1) [D:/Labs/327/group63-lab/lab4/signal_pipeline.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'accum' [D:/Labs/327/group63-lab/lab4/accum.sv:9]
+	Parameter DATAW bound to: 19 - type: integer 
+	Parameter ACCUMW bound to: 32 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'accum' (0#1) [D:/Labs/327/group63-lab/lab4/accum.sv:9]
+INFO: [Synth 8-6157] synthesizing module 'signal_pipeline__parameterized2' [D:/Labs/327/group63-lab/lab4/signal_pipeline.sv:3]
+	Parameter WIDTH bound to: 32 - type: integer 
+	Parameter DEPTH bound to: 1 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'signal_pipeline__parameterized2' (0#1) [D:/Labs/327/group63-lab/lab4/signal_pipeline.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'dot8_2lanes' [D:/Labs/327/group63-lab/lab4/dot8_2lanes.sv:5]
+	Parameter IWIDTH bound to: 8 - type: integer 
+	Parameter OWIDTH bound to: 19 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'double_mult_one_dsp' [D:/Labs/327/group63-lab/lab4/double_mult_one_dsp.sv:6]
+	Parameter IWIDTH bound to: 8 - type: integer 
+	Parameter OWIDTH bound to: 16 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'check_sign_invert_if_negative' [D:/Labs/327/group63-lab/lab4/check_sign_invert_if_negative.sv:3]
+	Parameter WIDTH bound to: 8 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'check_sign_invert_if_negative' (0#1) [D:/Labs/327/group63-lab/lab4/check_sign_invert_if_negative.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'check_sign_negate_if_negative' [D:/Labs/327/group63-lab/lab4/check_sign_negate_if_negative.sv:3]
+	Parameter WIDTH bound to: 8 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'check_sign_negate_if_negative' (0#1) [D:/Labs/327/group63-lab/lab4/check_sign_negate_if_negative.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'signal_pipeline__parameterized3' [D:/Labs/327/group63-lab/lab4/signal_pipeline.sv:3]
+	Parameter WIDTH bound to: 2 - type: integer 
+	Parameter DEPTH bound to: 2 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'signal_pipeline__parameterized3' (0#1) [D:/Labs/327/group63-lab/lab4/signal_pipeline.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'signal_pipeline__parameterized4' [D:/Labs/327/group63-lab/lab4/signal_pipeline.sv:3]
+	Parameter WIDTH bound to: 1 - type: integer 
+	Parameter DEPTH bound to: 6 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'signal_pipeline__parameterized4' (0#1) [D:/Labs/327/group63-lab/lab4/signal_pipeline.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'DSP48E1' [C:/Xilinx/Vivado/2024.2/scripts/rt/data/unisim_comp.v:41928]
+	Parameter ACASCREG bound to: 1 - type: integer 
+	Parameter ADREG bound to: 1 - type: integer 
+	Parameter ALUMODEREG bound to: 0 - type: integer 
+	Parameter AREG bound to: 1 - type: integer 
+	Parameter AUTORESET_PATDET bound to: NO_RESET - type: string 
+	Parameter A_INPUT bound to: DIRECT - type: string 
+	Parameter BCASCREG bound to: 1 - type: integer 
+	Parameter BREG bound to: 2 - type: integer 
+	Parameter B_INPUT bound to: DIRECT - type: string 
+	Parameter CARRYINREG bound to: 0 - type: integer 
+	Parameter CARRYINSELREG bound to: 0 - type: integer 
+	Parameter CREG bound to: 1 - type: integer 
+	Parameter DREG bound to: 1 - type: integer 
+	Parameter INMODEREG bound to: 0 - type: integer 
+	Parameter MASK bound to: 48'b001111111111111111111111111111111111111111111111 
+	Parameter MREG bound to: 1 - type: integer 
+	Parameter OPMODEREG bound to: 0 - type: integer 
+	Parameter PATTERN bound to: 48'b000000000000000000000000000000000000000000000000 
+	Parameter PREG bound to: 1 - type: integer 
+	Parameter SEL_MASK bound to: MASK - type: string 
+	Parameter SEL_PATTERN bound to: PATTERN - type: string 
+	Parameter USE_DPORT bound to: TRUE - type: string 
+	Parameter USE_MULT bound to: MULTIPLY - type: string 
+	Parameter USE_PATTERN_DETECT bound to: NO_PATDET - type: string 
+	Parameter USE_SIMD bound to: ONE48 - type: string 
+INFO: [Synth 8-6155] done synthesizing module 'DSP48E1' (0#1) [C:/Xilinx/Vivado/2024.2/scripts/rt/data/unisim_comp.v:41928]
+WARNING: [Synth 8-7071] port 'ACOUT' of module 'DSP48E1' is unconnected for instance 'inst' [D:/Labs/327/group63-lab/lab4/double_mult_one_dsp.sv:172]
+WARNING: [Synth 8-7071] port 'BCOUT' of module 'DSP48E1' is unconnected for instance 'inst' [D:/Labs/327/group63-lab/lab4/double_mult_one_dsp.sv:172]
+WARNING: [Synth 8-7071] port 'CARRYCASCOUT' of module 'DSP48E1' is unconnected for instance 'inst' [D:/Labs/327/group63-lab/lab4/double_mult_one_dsp.sv:172]
+WARNING: [Synth 8-7071] port 'CARRYOUT' of module 'DSP48E1' is unconnected for instance 'inst' [D:/Labs/327/group63-lab/lab4/double_mult_one_dsp.sv:172]
+WARNING: [Synth 8-7071] port 'MULTSIGNOUT' of module 'DSP48E1' is unconnected for instance 'inst' [D:/Labs/327/group63-lab/lab4/double_mult_one_dsp.sv:172]
+WARNING: [Synth 8-7071] port 'OVERFLOW' of module 'DSP48E1' is unconnected for instance 'inst' [D:/Labs/327/group63-lab/lab4/double_mult_one_dsp.sv:172]
+WARNING: [Synth 8-7071] port 'PATTERNBDETECT' of module 'DSP48E1' is unconnected for instance 'inst' [D:/Labs/327/group63-lab/lab4/double_mult_one_dsp.sv:172]
+WARNING: [Synth 8-7071] port 'PATTERNDETECT' of module 'DSP48E1' is unconnected for instance 'inst' [D:/Labs/327/group63-lab/lab4/double_mult_one_dsp.sv:172]
+WARNING: [Synth 8-7071] port 'PCOUT' of module 'DSP48E1' is unconnected for instance 'inst' [D:/Labs/327/group63-lab/lab4/double_mult_one_dsp.sv:172]
+WARNING: [Synth 8-7071] port 'UNDERFLOW' of module 'DSP48E1' is unconnected for instance 'inst' [D:/Labs/327/group63-lab/lab4/double_mult_one_dsp.sv:172]
+WARNING: [Synth 8-7023] instance 'inst' of module 'DSP48E1' has 49 connections declared, but only 39 given [D:/Labs/327/group63-lab/lab4/double_mult_one_dsp.sv:172]
+INFO: [Synth 8-6155] done synthesizing module 'double_mult_one_dsp' (0#1) [D:/Labs/327/group63-lab/lab4/double_mult_one_dsp.sv:6]
+INFO: [Synth 8-6157] synthesizing module 'adder_tree_ternary_more_lut_less_reg' [D:/Labs/327/group63-lab/lab4/adder_tree_ternary_more_lut_less_reg.sv:5]
+	Parameter DATAWIDTH bound to: 16 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'signal_pipeline__parameterized5' [D:/Labs/327/group63-lab/lab4/signal_pipeline.sv:3]
+	Parameter WIDTH bound to: 1 - type: integer 
+	Parameter DEPTH bound to: 3 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'signal_pipeline__parameterized5' (0#1) [D:/Labs/327/group63-lab/lab4/signal_pipeline.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'adder_tree_ternary_more_lut_less_reg' (0#1) [D:/Labs/327/group63-lab/lab4/adder_tree_ternary_more_lut_less_reg.sv:5]
+INFO: [Synth 8-6155] done synthesizing module 'dot8_2lanes' (0#1) [D:/Labs/327/group63-lab/lab4/dot8_2lanes.sv:5]
+INFO: [Synth 8-6157] synthesizing module 'signal_pipeline__parameterized6' [D:/Labs/327/group63-lab/lab4/signal_pipeline.sv:3]
+	Parameter WIDTH bound to: 1 - type: integer 
+	Parameter DEPTH bound to: 1 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'signal_pipeline__parameterized6' (0#1) [D:/Labs/327/group63-lab/lab4/signal_pipeline.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'mem_mod__parameterized0' [D:/Labs/327/group63-lab/lab4/mem_mod.sv:7]
+	Parameter DATAW bound to: 64 - type: integer 
+	Parameter DEPTH bound to: 256 - type: integer 
+	Parameter ADDRW bound to: 8 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'mem__parameterized0' [D:/Labs/327/group63-lab/lab4/mem.sv:7]
+	Parameter DATAW bound to: 64 - type: integer 
+	Parameter DEPTH bound to: 256 - type: integer 
+	Parameter ADDRW bound to: 8 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'mem__parameterized0' (0#1) [D:/Labs/327/group63-lab/lab4/mem.sv:7]
+INFO: [Synth 8-6155] done synthesizing module 'mem_mod__parameterized0' (0#1) [D:/Labs/327/group63-lab/lab4/mem_mod.sv:7]
+INFO: [Synth 8-6157] synthesizing module 'ctrl' [D:/Labs/327/group63-lab/lab4/ctrl.sv:9]
+	Parameter VEC_ADDRW bound to: 8 - type: integer 
+	Parameter MAT_ADDRW bound to: 9 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'ctrl' (0#1) [D:/Labs/327/group63-lab/lab4/ctrl.sv:9]
+INFO: [Synth 8-6157] synthesizing module 'signal_pipeline__parameterized7' [D:/Labs/327/group63-lab/lab4/signal_pipeline.sv:3]
+	Parameter WIDTH bound to: 1 - type: integer 
+	Parameter DEPTH bound to: 15 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'signal_pipeline__parameterized7' (0#1) [D:/Labs/327/group63-lab/lab4/signal_pipeline.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'signal_pipeline__parameterized8' [D:/Labs/327/group63-lab/lab4/signal_pipeline.sv:3]
+	Parameter WIDTH bound to: 1 - type: integer 
+	Parameter DEPTH bound to: 4 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'signal_pipeline__parameterized8' (0#1) [D:/Labs/327/group63-lab/lab4/signal_pipeline.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'mvm' (0#1) [D:/Labs/327/group63-lab/lab4/mvm.sv:7]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 1440.852 ; gain = 584.273
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 1440.852 ; gain = 584.273
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 1440.852 ; gain = 584.273
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.894 . Memory (MB): peak = 1440.852 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 208 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [D:/Labs/327/lab-starters/lab4/constraints.xdc]
+INFO: [Vivado 12-2286] Implicit search of objects for pattern 'clk' matched to 'port' objects. [D:/Labs/327/lab-starters/lab4/constraints.xdc:1]
+Resolution: To avoid ambiguous patterns, provide proper objects using get commands e.g. [get_nets xyz].
+Finished Parsing XDC File [D:/Labs/327/lab-starters/lab4/constraints.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.018 . Memory (MB): peak = 1613.254 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:01 ; elapsed = 00:00:01 . Memory (MB): peak = 1638.824 ; gain = 25.570
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:32 ; elapsed = 00:00:33 . Memory (MB): peak = 1638.824 ; gain = 782.246
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z020clg400-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:32 ; elapsed = 00:00:33 . Memory (MB): peak = 1638.824 ; gain = 782.246
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:32 ; elapsed = 00:00:33 . Memory (MB): peak = 1638.824 ; gain = 782.246
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'ctrl'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    IDLE |                              000 | 00000000000000000000000000000000
+       COMPUTE_FIRSTLAST |                              001 | 00000000000000000000000000000100
+           COMPUTE_FIRST |                              010 | 00000000000000000000000000000001
+                 COMPUTE |                              011 | 00000000000000000000000000000010
+            COMPUTE_LAST |                              100 | 00000000000000000000000000000011
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'ctrl'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:33 ; elapsed = 00:00:34 . Memory (MB): peak = 1638.824 ; gain = 782.246
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   3 Input   19 Bit       Adders := 52    
+	   3 Input   18 Bit       Adders := 104   
+	   2 Input   17 Bit       Adders := 52    
+	   2 Input   10 Bit       Adders := 1     
+	   2 Input    9 Bit       Adders := 2     
+	   2 Input    8 Bit       Adders := 209   
++---XORs : 
+	   2 Input      1 Bit         XORs := 208   
++---Registers : 
+	               64 Bit    Registers := 314   
+	               32 Bit    Registers := 52    
+	               19 Bit    Registers := 156   
+	               18 Bit    Registers := 104   
+	               17 Bit    Registers := 52    
+	               16 Bit    Registers := 832   
+	               10 Bit    Registers := 1     
+	                9 Bit    Registers := 2     
+	                8 Bit    Registers := 625   
+	                2 Bit    Registers := 832   
+	                1 Bit    Registers := 1908  
++---RAMs : 
+	              32K Bit	(512 X 64 bit)          RAMs := 52    
+	              16K Bit	(256 X 64 bit)          RAMs := 1     
++---Muxes : 
+	   2 Input   16 Bit        Muxes := 416   
+	   2 Input   10 Bit        Muxes := 1     
+	   2 Input    9 Bit        Muxes := 3     
+	   2 Input    8 Bit        Muxes := 418   
+	   5 Input    3 Bit        Muxes := 1     
+	   2 Input    3 Bit        Muxes := 6     
+	   2 Input    1 Bit        Muxes := 6     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 220 (col length:60)
+BRAMs: 280 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:01:07 ; elapsed = 00:01:13 . Memory (MB): peak = 1694.043 ; gain = 837.465
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Block RAM: Preliminary Mapping Report (see note below)
++------------+----------------------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|Module Name | RTL Object                                   | PORT A (Depth x Width) | W | R | PORT B (Depth x Width) | W | R | Ports driving FF | RAMB18 | RAMB36 | 
++------------+----------------------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|mvm         | lane[25].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[33].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[51].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[50].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[49].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[32].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[48].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[47].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[46].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[45].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[44].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[43].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[24].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[37].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[31].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[28].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[30].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[29].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[39].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[38].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[40].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[41].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[42].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[35].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[36].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[26].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[27].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[34].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[16].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[17].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[15].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[18].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[19].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[20].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[21].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[22].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[23].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[14].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[13].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[12].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[11].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[10].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[9].mat_mem_inst/mem_inst/mem_array_reg  | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[8].mat_mem_inst/mem_inst/mem_array_reg  | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[7].mat_mem_inst/mem_inst/mem_array_reg  | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[6].mat_mem_inst/mem_inst/mem_array_reg  | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[5].mat_mem_inst/mem_inst/mem_array_reg  | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[4].mat_mem_inst/mem_inst/mem_array_reg  | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[3].mat_mem_inst/mem_inst/mem_array_reg  | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[2].mat_mem_inst/mem_inst/mem_array_reg  | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[1].mat_mem_inst/mem_inst/mem_array_reg  | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[0].mat_mem_inst/mem_inst/mem_array_reg  | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | vec_mem_inst/mem_inst/mem_array_reg          | 256 x 64(READ_FIRST)   | W |   | 256 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
++------------+----------------------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+
+Note: The table above is a preliminary report that shows the Block RAMs at the current stage of the synthesis flow. Some Block RAMs may be reimplemented as non Block RAM primitives later in the synthesis flow. Multiple instantiated Block RAMs are reported only once. 
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:01:17 ; elapsed = 00:01:24 . Memory (MB): peak = 1868.734 ; gain = 1012.156
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:01:33 ; elapsed = 00:01:40 . Memory (MB): peak = 2023.008 ; gain = 1166.430
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Block RAM: Final Mapping Report
++------------+----------------------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|Module Name | RTL Object                                   | PORT A (Depth x Width) | W | R | PORT B (Depth x Width) | W | R | Ports driving FF | RAMB18 | RAMB36 | 
++------------+----------------------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|mvm         | lane[25].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[33].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[51].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[50].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[49].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[32].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[48].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[47].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[46].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[45].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[44].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[43].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[24].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[37].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[31].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[28].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[30].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[29].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[39].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[38].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[40].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[41].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[42].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[35].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[36].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[26].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[27].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[34].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[16].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[17].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[15].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[18].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[19].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[20].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[21].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[22].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[23].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[14].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[13].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[12].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[11].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[10].mat_mem_inst/mem_inst/mem_array_reg | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[9].mat_mem_inst/mem_inst/mem_array_reg  | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[8].mat_mem_inst/mem_inst/mem_array_reg  | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[7].mat_mem_inst/mem_inst/mem_array_reg  | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[6].mat_mem_inst/mem_inst/mem_array_reg  | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[5].mat_mem_inst/mem_inst/mem_array_reg  | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[4].mat_mem_inst/mem_inst/mem_array_reg  | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[3].mat_mem_inst/mem_inst/mem_array_reg  | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[2].mat_mem_inst/mem_inst/mem_array_reg  | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[1].mat_mem_inst/mem_inst/mem_array_reg  | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | lane[0].mat_mem_inst/mem_inst/mem_array_reg  | 512 x 64(READ_FIRST)   | W |   | 512 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|mvm         | vec_mem_inst/mem_inst/mem_array_reg          | 256 x 64(READ_FIRST)   | W |   | 256 x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
++------------+----------------------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:01:56 ; elapsed = 00:02:04 . Memory (MB): peak = 2094.629 ; gain = 1238.051
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:02:02 ; elapsed = 00:02:10 . Memory (MB): peak = 2184.625 ; gain = 1328.047
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:02:02 ; elapsed = 00:02:10 . Memory (MB): peak = 2184.625 ; gain = 1328.047
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:02:23 ; elapsed = 00:02:32 . Memory (MB): peak = 2210.480 ; gain = 1353.902
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:02:23 ; elapsed = 00:02:32 . Memory (MB): peak = 2210.480 ; gain = 1353.902
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:02:25 ; elapsed = 00:02:34 . Memory (MB): peak = 2235.371 ; gain = 1378.793
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:02:25 ; elapsed = 00:02:34 . Memory (MB): peak = 2235.371 ; gain = 1378.793
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+DSP Final Report (the ' indicates corresponding REG is set)
++-------------------------+-----------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name              | DSP Mapping           | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++-------------------------+-----------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|double_mult_one_dsp_1331 | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_1332 | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_1333 | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_1334 | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_1335 | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_1336 | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_1337 | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_1338 | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_1293 | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_1294 | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_1295 | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_1296 | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_1297 | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_1298 | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_1299 | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_1300 | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_1255 | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_1256 | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_1257 | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_1258 | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_1259 | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_1260 | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_1261 | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_1262 | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_1217 | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_1218 | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_1219 | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_1220 | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_1221 | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_1222 | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_1223 | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_1224 | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_1179 | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_1180 | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_1181 | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_1182 | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_1183 | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_1184 | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_1185 | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_1186 | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_1141 | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_1142 | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_1143 | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_1144 | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_1145 | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_1146 | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_1147 | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_1148 | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_1103 | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_1104 | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_1105 | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_1106 | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_1107 | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_1108 | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_1109 | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_1110 | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_1065 | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_1066 | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_1067 | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_1068 | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_1069 | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_1070 | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_1071 | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_1072 | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_1027 | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_1028 | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_1029 | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_1030 | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_1031 | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_1032 | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_1033 | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_1034 | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_989  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_990  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_991  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_992  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_993  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_994  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_995  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_996  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_951  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_952  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_953  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_954  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_955  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_956  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_957  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_958  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_913  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_914  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_915  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_916  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_917  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_918  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_919  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_920  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_875  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_876  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_877  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_878  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_879  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_880  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_881  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_882  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_837  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_838  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_839  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_840  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_841  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_842  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_843  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_844  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_799  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_800  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_801  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_802  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_803  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_804  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_805  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_806  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_761  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_762  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_763  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_764  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_765  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_766  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_767  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_768  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_723  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_724  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_725  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_726  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_727  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_728  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_729  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_730  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_685  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_686  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_687  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_688  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_689  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_690  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_691  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_692  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_647  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_648  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_649  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_650  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_651  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_652  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_653  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_654  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_609  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_610  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_611  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_612  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_613  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_614  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_615  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_616  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_571  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_572  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_573  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_574  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_575  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_576  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_577  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_578  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_533  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_534  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_535  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_536  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_537  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_538  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_539  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_540  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_495  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_496  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_497  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_498  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_499  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_500  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_501  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_502  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_457  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_458  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_459  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_460  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_461  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_462  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_463  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_464  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_419  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_420  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_421  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_422  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_423  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_424  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_425  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_426  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp      | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_385  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_386  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_387  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_388  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_389  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_390  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
+|double_mult_one_dsp_391  | (C'+((D'+A')'*B'')')' | 25     | 8      | 33     | 1      | 33     | 1    | 2    | 1    | 1    | 1     | 1    | 1    | 
++-------------------------+-----------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+---------+------+
+|      |Cell     |Count |
++------+---------+------+
+|1     |CARRY4   |  1404|
+|2     |DSP48E1  |   208|
+|3     |LUT1     |    52|
+|4     |LUT2     | 10455|
+|5     |LUT3     |  4998|
+|6     |LUT4     |   281|
+|7     |LUT5     |   481|
+|8     |LUT6     |  2829|
+|9     |RAMB36E1 |    53|
+|10    |FDRE     | 43912|
++------+---------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:02:25 ; elapsed = 00:02:34 . Memory (MB): peak = 2235.371 ; gain = 1378.793
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 1 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:02:02 ; elapsed = 00:02:20 . Memory (MB): peak = 2235.371 ; gain = 1180.820
+Synthesis Optimization Complete : Time (s): cpu = 00:02:25 ; elapsed = 00:02:34 . Memory (MB): peak = 2235.371 ; gain = 1378.793
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.860 . Memory (MB): peak = 2235.371 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 1665 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.023 . Memory (MB): peak = 2254.754 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: 77d76c4c
+INFO: [Common 17-83] Releasing license: Synthesis
+67 Infos, 12 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:02:39 ; elapsed = 00:02:51 . Memory (MB): peak = 2254.754 ; gain = 1635.293
+Write ShapeDB Complete: Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.049 . Memory (MB): peak = 2254.754 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'D:/Labs/327/lab4git/lab4git.runs/synth_1/mvm.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file mvm_utilization_synth.rpt -pb mvm_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Mon Jul 28 20:41:21 2025...

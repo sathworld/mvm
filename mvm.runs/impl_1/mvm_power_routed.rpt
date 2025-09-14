@@ -1,0 +1,1009 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+-------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version     : Vivado v.2024.2 (win64) Build 5239630 Fri Nov 08 22:35:27 MST 2024
+| Date             : Mon Jul 28 20:52:19 2025
+| Host             : LAPTOP-DAMIR running 64-bit major release  (build 9200)
+| Command          : report_power -file mvm_power_routed.rpt -pb mvm_power_summary_routed.pb -rpx mvm_power_routed.rpx
+| Design           : mvm
+| Device           : xc7z020clg400-1
+| Design State     : routed
+| Grade            : commercial
+| Process          : typical
+| Characterization : Production
+-------------------------------------------------------------------------------------------------------------------------------------------------
+
+Power Report
+
+Table of Contents
+-----------------
+1. Summary
+1.1 On-Chip Components
+1.2 Power Supply Summary
+1.3 Confidence Level
+2. Settings
+2.1 Environment
+2.2 Clock Constraints
+3. Detailed Reports
+3.1 By Hierarchy
+
+1. Summary
+----------
+
++--------------------------+----------------------------------+
+| Total On-Chip Power (W)  | 16.101 (Junction temp exceeded!) |
+| Design Power Budget (W)  | Unspecified*                     |
+| Power Budget Margin (W)  | NA                               |
+| Dynamic (W)              | 14.972                           |
+| Device Static (W)        | 1.129                            |
+| Effective TJA (C/W)      | 11.5                             |
+| Max Ambient (C)          | 0.0                              |
+| Junction Temperature (C) | 125.0                            |
+| Confidence Level         | Medium                           |
+| Setting File             | ---                              |
+| Simulation Activity File | ---                              |
+| Design Nets Matched      | NA                               |
++--------------------------+----------------------------------+
+* Specify Design Power Budget using, set_operating_conditions -design_power_budget <value in Watts>
+
+
+1.1 On-Chip Components
+----------------------
+
++----------------+-----------+----------+-----------+-----------------+
+| On-Chip        | Power (W) | Used     | Available | Utilization (%) |
++----------------+-----------+----------+-----------+-----------------+
+| Clocks         |     1.967 |        3 |       --- |             --- |
+| Slice Logic    |     2.488 |    62811 |       --- |             --- |
+|   LUT as Logic |     1.947 |    17410 |     53200 |           32.73 |
+|   Register     |     0.436 |    40873 |    106400 |           38.41 |
+|   CARRY4       |     0.105 |     1404 |     13300 |           10.56 |
+|   Others       |     0.000 |     1438 |       --- |             --- |
+| Signals        |     5.389 |    55779 |       --- |             --- |
+| Block RAM      |     2.680 |       53 |       140 |           37.86 |
+| DSPs           |     2.449 |      208 |       220 |           94.55 |
+| Static Power   |     1.129 |          |           |                 |
+| Total          |    16.101 |          |           |                 |
++----------------+-----------+----------+-----------+-----------------+
+
+
+1.2 Power Supply Summary
+------------------------
+
++-----------+-------------+-----------+-------------+------------+-------------+-------------+------------+
+| Source    | Voltage (V) | Total (A) | Dynamic (A) | Static (A) | Powerup (A) | Budget (A)  | Margin (A) |
++-----------+-------------+-----------+-------------+------------+-------------+-------------+------------+
+| Vccint    |       1.000 |    15.217 |      14.888 |      0.330 |       NA    | Unspecified | NA         |
+| Vccaux    |       1.800 |     0.100 |       0.000 |      0.100 |       NA    | Unspecified | NA         |
+| Vcco33    |       3.300 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| Vcco25    |       2.500 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| Vcco18    |       1.800 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| Vcco15    |       1.500 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| Vcco135   |       1.350 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| Vcco12    |       1.200 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| Vccaux_io |       1.800 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| Vccbram   |       1.000 |     0.171 |       0.085 |      0.086 |       NA    | Unspecified | NA         |
+| MGTAVcc   |       1.000 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| MGTAVtt   |       1.200 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| MGTVccaux |       1.800 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| Vccpint   |       1.000 |     0.473 |       0.000 |      0.473 |       NA    | Unspecified | NA         |
+| Vccpaux   |       1.800 |     0.010 |       0.000 |      0.010 |       NA    | Unspecified | NA         |
+| Vccpll    |       1.800 |     0.003 |       0.000 |      0.003 |       NA    | Unspecified | NA         |
+| Vcco_ddr  |       1.500 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| Vcco_mio0 |       1.800 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| Vcco_mio1 |       1.800 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| Vccadc    |       1.800 |     0.020 |       0.000 |      0.020 |       NA    | Unspecified | NA         |
++-----------+-------------+-----------+-------------+------------+-------------+-------------+------------+
+
+
+1.3 Confidence Level
+--------------------
+
++-----------------------------+------------+------------------------------------------------+------------------------------------------------------------------------------------------------------------+
+| User Input Data             | Confidence | Details                                        | Action                                                                                                     |
++-----------------------------+------------+------------------------------------------------+------------------------------------------------------------------------------------------------------------+
+| Design implementation state | High       | Design is routed                               |                                                                                                            |
+| Clock nodes activity        | High       | User specified more than 95% of clocks         |                                                                                                            |
+| I/O nodes activity          | High       | User specified more than 95% of inputs         |                                                                                                            |
+| Internal nodes activity     | Medium     | User specified less than 25% of internal nodes | Provide missing internal nodes activity with simulation results or by editing the "By Resource Type" views |
+| Device models               | High       | Device models are Production                   |                                                                                                            |
+|                             |            |                                                |                                                                                                            |
+| Overall confidence level    | Medium     |                                                |                                                                                                            |
++-----------------------------+------------+------------------------------------------------+------------------------------------------------------------------------------------------------------------+
+
+
+2. Settings
+-----------
+
+2.1 Environment
+---------------
+
++-----------------------+------------------------+
+| Ambient Temp (C)      | 25.0                   |
+| ThetaJA (C/W)         | 11.5                   |
+| Airflow (LFM)         | 250                    |
+| Heat Sink             | none                   |
+| ThetaSA (C/W)         | 0.0                    |
+| Board Selection       | medium (10"x10")       |
+| # of Board Layers     | 8to11 (8 to 11 Layers) |
+| Board Temperature (C) | 25.0                   |
++-----------------------+------------------------+
+
+
+2.2 Clock Constraints
+---------------------
+
++-------+--------+-----------------+
+| Clock | Domain | Constraint (ns) |
++-------+--------+-----------------+
+| clk   | clk    |             1.0 |
++-------+--------+-----------------+
+
+
+3. Detailed Reports
+-------------------
+
+3.1 By Hierarchy
+----------------
+
++-------------------------------+-----------+
+| Name                          | Power (W) |
++-------------------------------+-----------+
+| mvm                           |    14.972 |
+|   ctrl_inst                   |     0.045 |
+|   first_pipeline              |     0.023 |
+|   lane[0].accum_inst          |     0.006 |
+|   lane[0].dot8_pipeline       |     0.007 |
+|   lane[0].mat_mem_inst        |     0.056 |
+|     mem_inst                  |     0.056 |
+|   lane[0].mat_pipeline        |     0.018 |
+|   lane[0].result_pipeline     |     0.002 |
+|   lane[0].vec_pipeline        |     0.018 |
+|   lane[10].accum_inst         |     0.006 |
+|   lane[10].dot8_pipeline      |     0.010 |
+|   lane[10].mat_mem_inst       |     0.061 |
+|     mem_inst                  |     0.061 |
+|   lane[10].mat_pipeline       |     0.027 |
+|   lane[10].result_pipeline    |     0.002 |
+|   lane[10].vec_pipeline       |     0.025 |
+|   lane[11].accum_inst         |     0.006 |
+|   lane[11].dot8_pipeline      |     0.010 |
+|   lane[11].mat_mem_inst       |     0.057 |
+|     mem_inst                  |     0.057 |
+|   lane[11].mat_pipeline       |     0.027 |
+|   lane[11].result_pipeline    |     0.002 |
+|   lane[11].vec_pipeline       |     0.022 |
+|   lane[12].accum_inst         |     0.006 |
+|   lane[12].dot8_pipeline      |     0.009 |
+|   lane[12].mat_mem_inst       |     0.059 |
+|     mem_inst                  |     0.059 |
+|   lane[12].mat_pipeline       |     0.026 |
+|   lane[12].result_pipeline    |     0.002 |
+|   lane[12].vec_pipeline       |     0.021 |
+|   lane[13].accum_inst         |     0.006 |
+|   lane[13].dot8_pipeline      |     0.009 |
+|   lane[13].mat_mem_inst       |     0.057 |
+|     mem_inst                  |     0.057 |
+|   lane[13].mat_pipeline       |     0.020 |
+|   lane[13].result_pipeline    |     0.002 |
+|   lane[13].vec_pipeline       |     0.019 |
+|   lane[14].accum_inst         |     0.006 |
+|   lane[14].dot8_pipeline      |     0.009 |
+|   lane[14].mat_mem_inst       |     0.056 |
+|     mem_inst                  |     0.056 |
+|   lane[14].mat_pipeline       |     0.017 |
+|   lane[14].result_pipeline    |     0.002 |
+|   lane[14].vec_pipeline       |     0.024 |
+|   lane[15].accum_inst         |     0.006 |
+|   lane[15].dot8_pipeline      |     0.009 |
+|   lane[15].mat_mem_inst       |     0.057 |
+|     mem_inst                  |     0.057 |
+|   lane[15].mat_pipeline       |     0.015 |
+|   lane[15].result_pipeline    |     0.002 |
+|   lane[15].vec_pipeline       |     0.022 |
+|   lane[16].accum_inst         |     0.006 |
+|   lane[16].dot8_pipeline      |     0.008 |
+|   lane[16].mat_mem_inst       |     0.056 |
+|     mem_inst                  |     0.056 |
+|   lane[16].mat_pipeline       |     0.019 |
+|   lane[16].result_pipeline    |     0.002 |
+|   lane[16].vec_pipeline       |     0.017 |
+|   lane[17].accum_inst         |     0.006 |
+|   lane[17].dot8_pipeline      |     0.008 |
+|   lane[17].mat_mem_inst       |     0.055 |
+|     mem_inst                  |     0.055 |
+|   lane[17].mat_pipeline       |     0.016 |
+|   lane[17].result_pipeline    |     0.002 |
+|   lane[17].vec_pipeline       |     0.020 |
+|   lane[18].accum_inst         |     0.006 |
+|   lane[18].dot8_pipeline      |     0.007 |
+|   lane[18].mat_mem_inst       |     0.056 |
+|     mem_inst                  |     0.056 |
+|   lane[18].mat_pipeline       |     0.018 |
+|   lane[18].result_pipeline    |     0.002 |
+|   lane[18].vec_pipeline       |     0.019 |
+|   lane[19].accum_inst         |     0.006 |
+|   lane[19].dot8_pipeline      |     0.007 |
+|   lane[19].mat_mem_inst       |     0.056 |
+|     mem_inst                  |     0.056 |
+|   lane[19].mat_pipeline       |     0.017 |
+|   lane[19].result_pipeline    |     0.002 |
+|   lane[19].vec_pipeline       |     0.017 |
+|   lane[1].accum_inst          |     0.006 |
+|   lane[1].dot8_pipeline       |     0.007 |
+|   lane[1].mat_mem_inst        |     0.056 |
+|     mem_inst                  |     0.056 |
+|   lane[1].mat_pipeline        |     0.019 |
+|   lane[1].result_pipeline     |     0.002 |
+|   lane[1].vec_pipeline        |     0.021 |
+|   lane[20].accum_inst         |     0.006 |
+|   lane[20].dot8_pipeline      |     0.009 |
+|   lane[20].mat_mem_inst       |     0.055 |
+|     mem_inst                  |     0.055 |
+|   lane[20].mat_pipeline       |     0.016 |
+|   lane[20].result_pipeline    |     0.002 |
+|   lane[20].vec_pipeline       |     0.019 |
+|   lane[21].accum_inst         |     0.006 |
+|   lane[21].dot8_pipeline      |     0.009 |
+|   lane[21].mat_mem_inst       |     0.056 |
+|     mem_inst                  |     0.056 |
+|   lane[21].mat_pipeline       |     0.015 |
+|   lane[21].result_pipeline    |     0.002 |
+|   lane[21].vec_pipeline       |     0.022 |
+|   lane[22].accum_inst         |     0.006 |
+|   lane[22].dot8_pipeline      |     0.008 |
+|   lane[22].mat_mem_inst       |     0.057 |
+|     mem_inst                  |     0.057 |
+|   lane[22].mat_pipeline       |     0.016 |
+|   lane[22].result_pipeline    |     0.002 |
+|   lane[22].vec_pipeline       |     0.017 |
+|   lane[23].accum_inst         |     0.006 |
+|   lane[23].dot8_pipeline      |     0.008 |
+|   lane[23].mat_mem_inst       |     0.056 |
+|     mem_inst                  |     0.056 |
+|   lane[23].mat_pipeline       |     0.017 |
+|   lane[23].result_pipeline    |     0.002 |
+|   lane[23].vec_pipeline       |     0.018 |
+|   lane[24].accum_inst         |     0.006 |
+|   lane[24].dot8_pipeline      |     0.009 |
+|   lane[24].mat_mem_inst       |     0.055 |
+|     mem_inst                  |     0.055 |
+|   lane[24].mat_pipeline       |     0.015 |
+|   lane[24].result_pipeline    |     0.002 |
+|   lane[24].vec_pipeline       |     0.025 |
+|   lane[25].accum_inst         |     0.006 |
+|   lane[25].dot8_pipeline      |     0.009 |
+|   lane[25].mat_mem_inst       |     0.055 |
+|     mem_inst                  |     0.055 |
+|   lane[25].mat_pipeline       |     0.015 |
+|   lane[25].result_pipeline    |     0.002 |
+|   lane[25].vec_pipeline       |     0.018 |
+|   lane[26].accum_inst         |     0.006 |
+|   lane[26].dot8_pipeline      |     0.008 |
+|   lane[26].mat_mem_inst       |     0.055 |
+|     mem_inst                  |     0.055 |
+|   lane[26].mat_pipeline       |     0.017 |
+|   lane[26].result_pipeline    |     0.002 |
+|   lane[27].accum_inst         |     0.006 |
+|   lane[27].dot8_pipeline      |     0.008 |
+|   lane[27].mat_mem_inst       |     0.055 |
+|     mem_inst                  |     0.055 |
+|   lane[27].mat_pipeline       |     0.015 |
+|   lane[27].result_pipeline    |     0.002 |
+|   lane[28].accum_inst         |     0.006 |
+|   lane[28].dot8_pipeline      |     0.010 |
+|   lane[28].mat_mem_inst       |     0.055 |
+|     mem_inst                  |     0.055 |
+|   lane[28].mat_pipeline       |     0.015 |
+|   lane[28].result_pipeline    |     0.002 |
+|   lane[29].accum_inst         |     0.006 |
+|   lane[29].dot8_pipeline      |     0.010 |
+|   lane[29].mat_mem_inst       |     0.056 |
+|     mem_inst                  |     0.056 |
+|   lane[29].mat_pipeline       |     0.015 |
+|   lane[29].result_pipeline    |     0.002 |
+|   lane[2].accum_inst          |     0.006 |
+|   lane[2].dot8_pipeline       |     0.009 |
+|   lane[2].mat_mem_inst        |     0.059 |
+|     mem_inst                  |     0.059 |
+|   lane[2].mat_pipeline        |     0.023 |
+|   lane[2].result_pipeline     |     0.002 |
+|   lane[2].vec_pipeline        |     0.027 |
+|   lane[30].accum_inst         |     0.006 |
+|   lane[30].dot8_pipeline      |     0.007 |
+|   lane[30].mat_mem_inst       |     0.056 |
+|     mem_inst                  |     0.056 |
+|   lane[30].mat_pipeline       |     0.018 |
+|   lane[30].result_pipeline    |     0.002 |
+|   lane[31].accum_inst         |     0.006 |
+|   lane[31].dot8_pipeline      |     0.008 |
+|   lane[31].mat_mem_inst       |     0.056 |
+|     mem_inst                  |     0.056 |
+|   lane[31].mat_pipeline       |     0.018 |
+|   lane[31].result_pipeline    |     0.002 |
+|   lane[32].accum_inst         |     0.006 |
+|   lane[32].dot8_pipeline      |     0.007 |
+|   lane[32].mat_mem_inst       |     0.055 |
+|     mem_inst                  |     0.055 |
+|   lane[32].mat_pipeline       |     0.017 |
+|   lane[32].result_pipeline    |     0.002 |
+|   lane[33].accum_inst         |     0.006 |
+|   lane[33].dot8_pipeline      |     0.006 |
+|   lane[33].mat_mem_inst       |     0.056 |
+|     mem_inst                  |     0.056 |
+|   lane[33].mat_pipeline       |     0.020 |
+|   lane[33].result_pipeline    |     0.002 |
+|   lane[34].accum_inst         |     0.006 |
+|   lane[34].dot8_pipeline      |     0.007 |
+|   lane[34].mat_mem_inst       |     0.056 |
+|     mem_inst                  |     0.056 |
+|   lane[34].mat_pipeline       |     0.016 |
+|   lane[34].result_pipeline    |     0.002 |
+|   lane[35].accum_inst         |     0.006 |
+|   lane[35].dot8_pipeline      |     0.007 |
+|   lane[35].mat_mem_inst       |     0.055 |
+|     mem_inst                  |     0.055 |
+|   lane[35].mat_pipeline       |     0.017 |
+|   lane[35].result_pipeline    |     0.002 |
+|   lane[36].accum_inst         |     0.006 |
+|   lane[36].dot8_pipeline      |     0.008 |
+|   lane[36].mat_mem_inst       |     0.055 |
+|     mem_inst                  |     0.055 |
+|   lane[36].mat_pipeline       |     0.019 |
+|   lane[36].result_pipeline    |     0.002 |
+|   lane[37].accum_inst         |     0.006 |
+|   lane[37].dot8_pipeline      |     0.008 |
+|   lane[37].mat_mem_inst       |     0.060 |
+|     mem_inst                  |     0.060 |
+|   lane[37].mat_pipeline       |     0.024 |
+|   lane[37].result_pipeline    |     0.002 |
+|   lane[38].accum_inst         |     0.006 |
+|   lane[38].dot8_pipeline      |     0.006 |
+|   lane[38].mat_mem_inst       |     0.056 |
+|     mem_inst                  |     0.056 |
+|   lane[38].mat_pipeline       |     0.018 |
+|   lane[38].result_pipeline    |     0.002 |
+|   lane[39].accum_inst         |     0.006 |
+|   lane[39].dot8_pipeline      |     0.007 |
+|   lane[39].mat_mem_inst       |     0.055 |
+|     mem_inst                  |     0.055 |
+|   lane[39].mat_pipeline       |     0.019 |
+|   lane[39].result_pipeline    |     0.002 |
+|   lane[3].accum_inst          |     0.006 |
+|   lane[3].dot8_pipeline       |     0.009 |
+|   lane[3].mat_mem_inst        |     0.057 |
+|     mem_inst                  |     0.057 |
+|   lane[3].mat_pipeline        |     0.022 |
+|   lane[3].result_pipeline     |     0.002 |
+|   lane[3].vec_pipeline        |     0.028 |
+|   lane[40].accum_inst         |     0.006 |
+|   lane[40].dot8_pipeline      |     0.007 |
+|   lane[40].mat_mem_inst       |     0.058 |
+|     mem_inst                  |     0.058 |
+|   lane[40].mat_pipeline       |     0.023 |
+|   lane[40].result_pipeline    |     0.002 |
+|   lane[41].accum_inst         |     0.006 |
+|   lane[41].dot8_pipeline      |     0.007 |
+|   lane[41].mat_mem_inst       |     0.062 |
+|     mem_inst                  |     0.062 |
+|   lane[41].mat_pipeline       |     0.021 |
+|   lane[41].result_pipeline    |     0.002 |
+|   lane[42].accum_inst         |     0.006 |
+|   lane[42].dot8_pipeline      |     0.010 |
+|   lane[42].mat_mem_inst       |     0.060 |
+|     mem_inst                  |     0.060 |
+|   lane[42].mat_pipeline       |     0.020 |
+|   lane[42].result_pipeline    |     0.002 |
+|   lane[43].accum_inst         |     0.006 |
+|   lane[43].dot8_pipeline      |     0.009 |
+|   lane[43].mat_mem_inst       |     0.060 |
+|     mem_inst                  |     0.060 |
+|   lane[43].mat_pipeline       |     0.019 |
+|   lane[43].result_pipeline    |     0.002 |
+|   lane[44].accum_inst         |     0.006 |
+|   lane[44].dot8_pipeline      |     0.007 |
+|   lane[44].mat_mem_inst       |     0.057 |
+|     mem_inst                  |     0.057 |
+|   lane[44].mat_pipeline       |     0.024 |
+|   lane[44].result_pipeline    |     0.002 |
+|   lane[45].accum_inst         |     0.006 |
+|   lane[45].dot8_pipeline      |     0.007 |
+|   lane[45].mat_mem_inst       |     0.057 |
+|     mem_inst                  |     0.057 |
+|   lane[45].mat_pipeline       |     0.020 |
+|   lane[45].result_pipeline    |     0.002 |
+|   lane[46].accum_inst         |     0.006 |
+|   lane[46].dot8_pipeline      |     0.007 |
+|   lane[46].mat_mem_inst       |     0.055 |
+|     mem_inst                  |     0.055 |
+|   lane[46].mat_pipeline       |     0.015 |
+|   lane[46].result_pipeline    |     0.002 |
+|   lane[47].accum_inst         |     0.006 |
+|   lane[47].dot8_pipeline      |     0.007 |
+|   lane[47].mat_mem_inst       |     0.055 |
+|     mem_inst                  |     0.055 |
+|   lane[47].mat_pipeline       |     0.016 |
+|   lane[47].result_pipeline    |     0.002 |
+|   lane[48].accum_inst         |     0.006 |
+|   lane[48].dot8_pipeline      |     0.010 |
+|   lane[48].mat_mem_inst       |     0.061 |
+|     mem_inst                  |     0.061 |
+|   lane[48].mat_pipeline       |     0.028 |
+|   lane[48].result_pipeline    |     0.002 |
+|   lane[49].accum_inst         |     0.006 |
+|   lane[49].dot8_pipeline      |     0.009 |
+|   lane[49].mat_mem_inst       |     0.063 |
+|     mem_inst                  |     0.063 |
+|   lane[49].mat_pipeline       |     0.030 |
+|   lane[49].result_pipeline    |     0.002 |
+|   lane[4].accum_inst          |     0.006 |
+|   lane[4].dot8_pipeline       |     0.010 |
+|   lane[4].mat_mem_inst        |     0.058 |
+|     mem_inst                  |     0.058 |
+|   lane[4].mat_pipeline        |     0.025 |
+|   lane[4].result_pipeline     |     0.002 |
+|   lane[4].vec_pipeline        |     0.019 |
+|   lane[50].accum_inst         |     0.006 |
+|   lane[50].dot8_pipeline      |     0.007 |
+|   lane[50].mat_mem_inst       |     0.056 |
+|     mem_inst                  |     0.056 |
+|   lane[50].mat_pipeline       |     0.020 |
+|   lane[50].result_pipeline    |     0.002 |
+|   lane[51].accum_inst         |     0.006 |
+|   lane[51].dot8_pipeline      |     0.007 |
+|   lane[51].mat_mem_inst       |     0.056 |
+|     mem_inst                  |     0.056 |
+|   lane[51].mat_pipeline       |     0.021 |
+|   lane[51].result_pipeline    |     0.002 |
+|   lane[5].accum_inst          |     0.006 |
+|   lane[5].dot8_pipeline       |     0.010 |
+|   lane[5].mat_mem_inst        |     0.062 |
+|     mem_inst                  |     0.062 |
+|   lane[5].mat_pipeline        |     0.025 |
+|   lane[5].result_pipeline     |     0.002 |
+|   lane[5].vec_pipeline        |     0.023 |
+|   lane[6].accum_inst          |     0.006 |
+|   lane[6].dot8_pipeline       |     0.011 |
+|   lane[6].mat_mem_inst        |     0.059 |
+|     mem_inst                  |     0.059 |
+|   lane[6].mat_pipeline        |     0.031 |
+|   lane[6].result_pipeline     |     0.002 |
+|   lane[6].vec_pipeline        |     0.021 |
+|   lane[7].accum_inst          |     0.006 |
+|   lane[7].dot8_pipeline       |     0.011 |
+|   lane[7].mat_mem_inst        |     0.059 |
+|     mem_inst                  |     0.059 |
+|   lane[7].mat_pipeline        |     0.034 |
+|   lane[7].result_pipeline     |     0.002 |
+|   lane[7].vec_pipeline        |     0.026 |
+|   lane[8].accum_inst          |     0.006 |
+|   lane[8].dot8_pipeline       |     0.007 |
+|   lane[8].mat_mem_inst        |     0.058 |
+|     mem_inst                  |     0.058 |
+|   lane[8].mat_pipeline        |     0.018 |
+|   lane[8].result_pipeline     |     0.002 |
+|   lane[8].vec_pipeline        |     0.021 |
+|   lane[9].accum_inst          |     0.006 |
+|   lane[9].dot8_pipeline       |     0.007 |
+|   lane[9].mat_mem_inst        |     0.059 |
+|     mem_inst                  |     0.059 |
+|   lane[9].mat_pipeline        |     0.024 |
+|   lane[9].result_pipeline     |     0.002 |
+|   lane[9].vec_pipeline        |     0.019 |
+|   lane_pair[0].dot_inst       |     0.361 |
+|     adder_inst_lane0          |     0.050 |
+|     adder_inst_lane1          |     0.050 |
+|     mult_gen[0].mult_inst     |     0.036 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[1].mult_inst     |     0.031 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[2].mult_inst     |     0.038 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[3].mult_inst     |     0.032 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[4].mult_inst     |     0.031 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[5].mult_inst     |     0.030 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[6].mult_inst     |     0.032 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[7].mult_inst     |     0.030 |
+|       pipeline_M_invert_adder |     0.002 |
+|   lane_pair[10].dot_inst      |     0.351 |
+|     adder_inst_lane0          |     0.053 |
+|     adder_inst_lane1          |     0.053 |
+|     mult_gen[0].mult_inst     |     0.030 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[1].mult_inst     |     0.031 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[2].mult_inst     |     0.032 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[3].mult_inst     |     0.030 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[4].mult_inst     |     0.030 |
+|       pipeline_M_invert_adder |     0.002 |
+|       pipeline_M_invert_out   |     0.001 |
+|     mult_gen[5].mult_inst     |     0.030 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[6].mult_inst     |     0.032 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[7].mult_inst     |     0.030 |
+|       pipeline_M_invert_adder |     0.002 |
+|   lane_pair[11].dot_inst      |     0.362 |
+|     adder_inst_lane0          |     0.055 |
+|     adder_inst_lane1          |     0.054 |
+|     mult_gen[0].mult_inst     |     0.032 |
+|       pipeline_M_invert_adder |     0.002 |
+|       pipeline_M_invert_out   |     0.001 |
+|     mult_gen[1].mult_inst     |     0.032 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[2].mult_inst     |     0.031 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[3].mult_inst     |     0.031 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[4].mult_inst     |     0.031 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[5].mult_inst     |     0.034 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[6].mult_inst     |     0.031 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[7].mult_inst     |     0.030 |
+|       pipeline_M_invert_adder |     0.002 |
+|   lane_pair[12].dot_inst      |     0.351 |
+|     adder_inst_lane0          |     0.052 |
+|     adder_inst_lane1          |     0.052 |
+|     mult_gen[0].mult_inst     |     0.030 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[1].mult_inst     |     0.032 |
+|       pipeline_M_invert_adder |     0.002 |
+|       pipeline_M_invert_out   |     0.001 |
+|     mult_gen[2].mult_inst     |     0.030 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[3].mult_inst     |     0.032 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[4].mult_inst     |     0.031 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[5].mult_inst     |     0.031 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[6].mult_inst     |     0.031 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[7].mult_inst     |     0.029 |
+|       pipeline_M_invert_adder |     0.002 |
+|   lane_pair[13].dot_inst      |     0.347 |
+|     adder_inst_lane0          |     0.051 |
+|     adder_inst_lane1          |     0.051 |
+|     mult_gen[0].mult_inst     |     0.033 |
+|       pipeline_M_invert_adder |     0.002 |
+|       pipeline_M_invert_out   |     0.001 |
+|     mult_gen[1].mult_inst     |     0.030 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[2].mult_inst     |     0.030 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[3].mult_inst     |     0.030 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[4].mult_inst     |     0.030 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[5].mult_inst     |     0.032 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[6].mult_inst     |     0.029 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[7].mult_inst     |     0.030 |
+|       pipeline_M_invert_adder |     0.002 |
+|   lane_pair[14].dot_inst      |     0.349 |
+|     adder_inst_lane0          |     0.052 |
+|     adder_inst_lane1          |     0.050 |
+|     mult_gen[0].mult_inst     |     0.033 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[1].mult_inst     |     0.031 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[2].mult_inst     |     0.030 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[3].mult_inst     |     0.030 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[4].mult_inst     |     0.031 |
+|       pipeline_M_invert_adder |     0.002 |
+|       pipeline_M_invert_out   |     0.001 |
+|     mult_gen[5].mult_inst     |     0.032 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[6].mult_inst     |     0.029 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[7].mult_inst     |     0.031 |
+|       pipeline_M_invert_adder |     0.002 |
+|   lane_pair[15].dot_inst      |     0.371 |
+|     adder_inst_lane0          |     0.051 |
+|     adder_inst_lane1          |     0.052 |
+|     mult_gen[0].mult_inst     |     0.033 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[1].mult_inst     |     0.033 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[2].mult_inst     |     0.036 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[3].mult_inst     |     0.034 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[4].mult_inst     |     0.033 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[5].mult_inst     |     0.033 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[6].mult_inst     |     0.032 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[7].mult_inst     |     0.033 |
+|       pipeline_M_invert_adder |     0.002 |
+|   lane_pair[16].dot_inst      |     0.364 |
+|     adder_inst_lane0          |     0.054 |
+|     adder_inst_lane1          |     0.053 |
+|     mult_gen[0].mult_inst     |     0.032 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[1].mult_inst     |     0.030 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[2].mult_inst     |     0.031 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[3].mult_inst     |     0.033 |
+|       pipeline_M_invert_adder |     0.002 |
+|       pipeline_M_invert_out   |     0.001 |
+|     mult_gen[4].mult_inst     |     0.029 |
+|       pipeline_M_invert_adder |     0.002 |
+|       pipeline_M_invert_out   |     0.001 |
+|     mult_gen[5].mult_inst     |     0.037 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[6].mult_inst     |     0.031 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[7].mult_inst     |     0.031 |
+|       pipeline_M_invert_adder |     0.002 |
+|   lane_pair[17].dot_inst      |     0.359 |
+|     adder_inst_lane0          |     0.051 |
+|     adder_inst_lane1          |     0.050 |
+|     mult_gen[0].mult_inst     |     0.034 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[1].mult_inst     |     0.035 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[2].mult_inst     |     0.035 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[3].mult_inst     |     0.030 |
+|       pipeline_M_invert_adder |     0.002 |
+|       pipeline_M_invert_out   |     0.001 |
+|     mult_gen[4].mult_inst     |     0.030 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[5].mult_inst     |     0.031 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[6].mult_inst     |     0.030 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[7].mult_inst     |     0.032 |
+|       pipeline_M_invert_adder |     0.002 |
+|   lane_pair[18].dot_inst      |     0.366 |
+|     adder_inst_lane0          |     0.053 |
+|     adder_inst_lane1          |     0.053 |
+|     mult_gen[0].mult_inst     |     0.031 |
+|       pipeline_M_invert_adder |     0.002 |
+|       pipeline_M_invert_out   |     0.001 |
+|     mult_gen[1].mult_inst     |     0.031 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[2].mult_inst     |     0.031 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[3].mult_inst     |     0.032 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[4].mult_inst     |     0.035 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[5].mult_inst     |     0.036 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[6].mult_inst     |     0.032 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[7].mult_inst     |     0.031 |
+|       pipeline_M_invert_adder |     0.002 |
+|   lane_pair[19].dot_inst      |     0.364 |
+|     adder_inst_lane0          |     0.051 |
+|     adder_inst_lane1          |     0.052 |
+|     mult_gen[0].mult_inst     |     0.033 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[1].mult_inst     |     0.033 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[2].mult_inst     |     0.032 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[3].mult_inst     |     0.032 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[4].mult_inst     |     0.033 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[5].mult_inst     |     0.033 |
+|       pipeline_M_invert_adder |     0.002 |
+|       pipeline_M_invert_out   |     0.001 |
+|     mult_gen[6].mult_inst     |     0.031 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[7].mult_inst     |     0.033 |
+|       pipeline_M_invert_adder |     0.002 |
+|   lane_pair[1].dot_inst       |     0.359 |
+|     adder_inst_lane0          |     0.053 |
+|     adder_inst_lane1          |     0.054 |
+|     mult_gen[0].mult_inst     |     0.031 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[1].mult_inst     |     0.031 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[2].mult_inst     |     0.032 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[3].mult_inst     |     0.031 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[4].mult_inst     |     0.031 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[5].mult_inst     |     0.033 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[6].mult_inst     |     0.031 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[7].mult_inst     |     0.032 |
+|       pipeline_M_invert_adder |     0.002 |
+|   lane_pair[20].dot_inst      |     0.357 |
+|     adder_inst_lane0          |     0.053 |
+|     adder_inst_lane1          |     0.054 |
+|     mult_gen[0].mult_inst     |     0.031 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[1].mult_inst     |     0.031 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[2].mult_inst     |     0.030 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[3].mult_inst     |     0.030 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[4].mult_inst     |     0.031 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[5].mult_inst     |     0.032 |
+|       pipeline_M_invert_adder |     0.002 |
+|       pipeline_M_invert_out   |     0.001 |
+|     mult_gen[6].mult_inst     |     0.030 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[7].mult_inst     |     0.035 |
+|       pipeline_M_invert_adder |     0.002 |
+|   lane_pair[21].dot_inst      |     0.352 |
+|     adder_inst_lane0          |     0.052 |
+|     adder_inst_lane1          |     0.051 |
+|     mult_gen[0].mult_inst     |     0.031 |
+|       pipeline_M_invert_adder |     0.002 |
+|       pipeline_M_invert_out   |     0.001 |
+|     mult_gen[1].mult_inst     |     0.031 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[2].mult_inst     |     0.031 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[3].mult_inst     |     0.031 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[4].mult_inst     |     0.032 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[5].mult_inst     |     0.031 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[6].mult_inst     |     0.031 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[7].mult_inst     |     0.032 |
+|       pipeline_M_invert_adder |     0.002 |
+|   lane_pair[22].dot_inst      |     0.373 |
+|     adder_inst_lane0          |     0.053 |
+|     adder_inst_lane1          |     0.053 |
+|     mult_gen[0].mult_inst     |     0.035 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[1].mult_inst     |     0.031 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[2].mult_inst     |     0.041 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[3].mult_inst     |     0.032 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[4].mult_inst     |     0.030 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[5].mult_inst     |     0.031 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[6].mult_inst     |     0.034 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[7].mult_inst     |     0.032 |
+|       pipeline_M_invert_adder |     0.002 |
+|   lane_pair[23].dot_inst      |     0.341 |
+|     adder_inst_lane0          |     0.051 |
+|     adder_inst_lane1          |     0.051 |
+|     mult_gen[0].mult_inst     |     0.031 |
+|       pipeline_M_invert_adder |     0.002 |
+|       pipeline_M_invert_out   |     0.001 |
+|     mult_gen[1].mult_inst     |     0.030 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[2].mult_inst     |     0.029 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[3].mult_inst     |     0.029 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[4].mult_inst     |     0.030 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[5].mult_inst     |     0.030 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[6].mult_inst     |     0.029 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[7].mult_inst     |     0.030 |
+|       pipeline_M_invert_adder |     0.002 |
+|   lane_pair[24].dot_inst      |     0.362 |
+|     adder_inst_lane0          |     0.053 |
+|     adder_inst_lane1          |     0.051 |
+|     mult_gen[0].mult_inst     |     0.031 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[1].mult_inst     |     0.030 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[2].mult_inst     |     0.032 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[3].mult_inst     |     0.031 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[4].mult_inst     |     0.032 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[5].mult_inst     |     0.032 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[6].mult_inst     |     0.036 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[7].mult_inst     |     0.032 |
+|       pipeline_M_invert_adder |     0.002 |
+|   lane_pair[25].dot_inst      |     0.372 |
+|     adder_inst_lane0          |     0.055 |
+|     adder_inst_lane1          |     0.054 |
+|     mult_gen[0].mult_inst     |     0.034 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[1].mult_inst     |     0.033 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[2].mult_inst     |     0.031 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[3].mult_inst     |     0.040 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[4].mult_inst     |     0.032 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[5].mult_inst     |     0.031 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[6].mult_inst     |     0.031 |
+|       pipeline_M_invert_adder |     0.002 |
+|       pipeline_M_invert_out   |     0.001 |
+|     mult_gen[7].mult_inst     |     0.030 |
+|       pipeline_M_invert_adder |     0.002 |
+|   lane_pair[2].dot_inst       |     0.363 |
+|     adder_inst_lane0          |     0.052 |
+|     adder_inst_lane1          |     0.053 |
+|     mult_gen[0].mult_inst     |     0.032 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[1].mult_inst     |     0.032 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[2].mult_inst     |     0.034 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[3].mult_inst     |     0.034 |
+|       pipeline_M_invert_adder |     0.002 |
+|       pipeline_M_invert_out   |     0.001 |
+|     mult_gen[4].mult_inst     |     0.031 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[5].mult_inst     |     0.033 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[6].mult_inst     |     0.030 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[7].mult_inst     |     0.030 |
+|       pipeline_M_invert_adder |     0.002 |
+|   lane_pair[3].dot_inst       |     0.374 |
+|     adder_inst_lane0          |     0.053 |
+|     adder_inst_lane1          |     0.055 |
+|     mult_gen[0].mult_inst     |     0.032 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[1].mult_inst     |     0.033 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[2].mult_inst     |     0.033 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[3].mult_inst     |     0.033 |
+|       pipeline_M_invert_adder |     0.002 |
+|       pipeline_M_invert_out   |     0.001 |
+|     mult_gen[4].mult_inst     |     0.033 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[5].mult_inst     |     0.033 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[6].mult_inst     |     0.034 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[7].mult_inst     |     0.035 |
+|       pipeline_M_invert_adder |     0.002 |
+|   lane_pair[4].dot_inst       |     0.353 |
+|     adder_inst_lane0          |     0.052 |
+|     adder_inst_lane1          |     0.052 |
+|     mult_gen[0].mult_inst     |     0.031 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[1].mult_inst     |     0.029 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[2].mult_inst     |     0.032 |
+|       pipeline_M_invert_adder |     0.002 |
+|       pipeline_M_invert_out   |     0.001 |
+|     mult_gen[3].mult_inst     |     0.030 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[4].mult_inst     |     0.031 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[5].mult_inst     |     0.031 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[6].mult_inst     |     0.033 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[7].mult_inst     |     0.032 |
+|       pipeline_M_invert_adder |     0.002 |
+|       pipeline_M_invert_out   |     0.001 |
+|   lane_pair[5].dot_inst       |     0.361 |
+|     adder_inst_lane0          |     0.051 |
+|     adder_inst_lane1          |     0.051 |
+|     mult_gen[0].mult_inst     |     0.031 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[1].mult_inst     |     0.032 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[2].mult_inst     |     0.032 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[3].mult_inst     |     0.033 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[4].mult_inst     |     0.033 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[5].mult_inst     |     0.032 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[6].mult_inst     |     0.032 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[7].mult_inst     |     0.032 |
+|       pipeline_M_invert_adder |     0.002 |
+|   lane_pair[6].dot_inst       |     0.354 |
+|     adder_inst_lane0          |     0.053 |
+|     adder_inst_lane1          |     0.052 |
+|     mult_gen[0].mult_inst     |     0.031 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[1].mult_inst     |     0.031 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[2].mult_inst     |     0.034 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[3].mult_inst     |     0.031 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[4].mult_inst     |     0.031 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[5].mult_inst     |     0.031 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[6].mult_inst     |     0.030 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[7].mult_inst     |     0.029 |
+|       pipeline_M_invert_adder |     0.002 |
+|   lane_pair[7].dot_inst       |     0.347 |
+|     adder_inst_lane0          |     0.052 |
+|     adder_inst_lane1          |     0.051 |
+|     mult_gen[0].mult_inst     |     0.030 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[1].mult_inst     |     0.030 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[2].mult_inst     |     0.031 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[3].mult_inst     |     0.030 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[4].mult_inst     |     0.031 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[5].mult_inst     |     0.031 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[6].mult_inst     |     0.030 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[7].mult_inst     |     0.032 |
+|       pipeline_M_invert_adder |     0.002 |
+|   lane_pair[8].dot_inst       |     0.344 |
+|     adder_inst_lane0          |     0.051 |
+|     adder_inst_lane1          |     0.050 |
+|     mult_gen[0].mult_inst     |     0.031 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[1].mult_inst     |     0.030 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[2].mult_inst     |     0.030 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[3].mult_inst     |     0.031 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[4].mult_inst     |     0.031 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[5].mult_inst     |     0.030 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[6].mult_inst     |     0.030 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[7].mult_inst     |     0.029 |
+|       pipeline_M_invert_adder |     0.002 |
+|   lane_pair[9].dot_inst       |     0.361 |
+|     adder_inst_lane0          |     0.052 |
+|     adder_inst_lane1          |     0.050 |
+|     mult_gen[0].mult_inst     |     0.037 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[1].mult_inst     |     0.030 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[2].mult_inst     |     0.029 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[3].mult_inst     |     0.036 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[4].mult_inst     |     0.036 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[5].mult_inst     |     0.031 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[6].mult_inst     |     0.030 |
+|       pipeline_M_invert_adder |     0.002 |
+|     mult_gen[7].mult_inst     |     0.029 |
+|       pipeline_M_invert_adder |     0.002 |
+|   last_pipeline               |     0.001 |
+|   vec_mem_inst                |     0.188 |
+|     mem_inst                  |     0.188 |
++-------------------------------+-----------+
+
+
